@@ -1,0 +1,54 @@
+{
+  "dataset": "google/fleurs",
+  "language": "sw_ke",
+  "seed": 42,
+  "splits": {
+    "train": {
+      "samples": 3070,
+      "seconds": 48495.78000000006,
+      "hours": 13.471050000000016
+    },
+    "validation": {
+      "samples": 211,
+      "seconds": 2886.0599999999995,
+      "hours": 0.8016833333333332
+    },
+    "test": {
+      "samples": 487,
+      "seconds": 6939.419999999997,
+      "hours": 1.9276166666666659
+    }
+  },
+  "duration_policy": {
+    "max_seconds": 30.0,
+    "subset_filter_before_shuffle": true
+  },
+  "eligible_splits": {
+    "train": {
+      "samples": 2998,
+      "seconds": 45885.90000000006,
+      "hours": 12.74608333333335,
+      "excluded_samples": 72,
+      "excluded_seconds": 2609.8799999999974
+    },
+    "validation": {
+      "samples": 210,
+      "seconds": 2843.64,
+      "hours": 0.7898999999999999,
+      "excluded_samples": 1,
+      "excluded_seconds": 42.41999999999962
+    },
+    "test": {
+      "samples": 487,
+      "seconds": 6939.419999999997,
+      "hours": 1.9276166666666659,
+      "excluded_samples": 0,
+      "excluded_seconds": 0.0
+    }
+  },
+  "train_1h": {
+    "samples": 234,
+    "seconds": 3598.8600000000006,
+    "hours": 0.9996833333333335
+  }
+}

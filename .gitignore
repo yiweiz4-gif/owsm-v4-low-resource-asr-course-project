@@ -3,7 +3,7 @@ __pycache__/
 .venv/
 .env
 .env.*
-data/
+/data/
 models/
 results/**/*.pt
 results/**/*.pth

@@ -1,0 +1,7 @@
+{
+  "dataset": "google/fleurs",
+  "language": "en_us",
+  "split": "test",
+  "samples": 647,
+  "hours": 1.7744166666666663
+}
