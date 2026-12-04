@@ -1,0 +1,87 @@
+{
+  "config": {
+    "model_tag": "espnet/owsm_v4_base_102M",
+    "method": "adapter",
+    "language": "gl_es",
+    "seed": 42,
+    "batch_size": 1,
+    "lr": 0.0001,
+    "threads": 4,
+    "max_train_samples": null,
+    "max_valid_samples": null,
+    "device": "cuda",
+    "dtype": "float32",
+    "optimizer": "AdamW",
+    "weight_decay": 0.01,
+    "gradient_clip_norm": 5.0,
+    "audio_policy": "right_pad_30s_v1",
+    "max_seconds": 30.0,
+    "train": {
+      "manifest_sha256": "602e92ddd8e608ecd5cedf96619e491a27b744dae0bca1c251975d859ad04825",
+      "effective_sha256": "73624572804aa34fa6a9473302d04ca8a1494ab0512317fe0ec96403dd78e597",
+      "raw": {
+        "samples": 2175,
+        "seconds": 24062.2,
+        "hours": 6.683944444444444
+      },
+      "eligible": {
+        "samples": 2174,
+        "seconds": 24028.7,
+        "hours": 6.6746388888888895
+      },
+      "used": {
+        "samples": 2174,
+        "seconds": 24028.7,
+        "hours": 6.6746388888888895
+      },
+      "excluded_samples": 1,
+      "excluded_seconds": 33.5
+    },
+    "validation": {
+      "manifest_sha256": "ed42b7489f78884e7c8efe9f3196ec5354a74cbc9b77e4939b7f391fc0dcf169",
+      "effective_sha256": "b3744e965cf0036ac8d5324104be02fbefd09ba578f81741c958ea2519175b18",
+      "raw": {
+        "samples": 395,
+        "seconds": 3770.22,
+        "hours": 1.0472833333333333
+      },
+      "eligible": {
+        "samples": 395,
+        "seconds": 3770.22,
+        "hours": 1.0472833333333333
+      },
+      "used": {
+        "samples": 395,
+        "seconds": 3770.22,
+        "hours": 1.0472833333333333
+      },
+      "excluded_samples": 0,
+      "excluded_seconds": 0.0
+    },
+    "versions": {
+      "torch": "2.11.0+cu128",
+      "espnet": "202610.post2",
+      "numpy": "2.5.4",
+      "soundfile": "0.14.0"
+    },
+    "method_options": {
+      "architecture": "ffn_output_residual_v1",
+      "placement": "both",
+      "bottleneck_dim": 64
+    }
+  },
+  "parameters": {
+    "total": 102515492,
+    "trainable": 595200
+  },
+  "runtime": {
+    "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+    "cuda_build": "12.8"
+  },
+  "request": {
+    "target_epochs": 10,
+    "resume": false,
+    "train_manifest": "/home/yiwei/18781proj/owsm-low-resource-asr/configs/data/gl_es/train_full.jsonl",
+    "valid_manifest": "/home/yiwei/18781proj/owsm-low-resource-asr/configs/data/gl_es/validation.jsonl"
+  }
+}

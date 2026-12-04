@@ -1,0 +1,6 @@
+method: lora
+lora:
+  placement: both  # encoder | decoder | both; attention query/value projections
+  rank: 8
+  alpha: 16.0
+  dropout: 0.0

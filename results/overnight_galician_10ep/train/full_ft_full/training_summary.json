@@ -1,0 +1,180 @@
+{
+  "config": {
+    "model_tag": "espnet/owsm_v4_base_102M",
+    "method": "full_ft",
+    "language": "gl_es",
+    "seed": 42,
+    "batch_size": 1,
+    "lr": 1e-05,
+    "threads": 4,
+    "max_train_samples": null,
+    "max_valid_samples": null,
+    "device": "cuda",
+    "dtype": "float32",
+    "optimizer": "AdamW",
+    "weight_decay": 0.01,
+    "gradient_clip_norm": 5.0,
+    "audio_policy": "right_pad_30s_v1",
+    "max_seconds": 30.0,
+    "train": {
+      "manifest_sha256": "602e92ddd8e608ecd5cedf96619e491a27b744dae0bca1c251975d859ad04825",
+      "effective_sha256": "73624572804aa34fa6a9473302d04ca8a1494ab0512317fe0ec96403dd78e597",
+      "raw": {
+        "samples": 2175,
+        "seconds": 24062.2,
+        "hours": 6.683944444444444
+      },
+      "eligible": {
+        "samples": 2174,
+        "seconds": 24028.7,
+        "hours": 6.6746388888888895
+      },
+      "used": {
+        "samples": 2174,
+        "seconds": 24028.7,
+        "hours": 6.6746388888888895
+      },
+      "excluded_samples": 1,
+      "excluded_seconds": 33.5
+    },
+    "validation": {
+      "manifest_sha256": "ed42b7489f78884e7c8efe9f3196ec5354a74cbc9b77e4939b7f391fc0dcf169",
+      "effective_sha256": "b3744e965cf0036ac8d5324104be02fbefd09ba578f81741c958ea2519175b18",
+      "raw": {
+        "samples": 395,
+        "seconds": 3770.22,
+        "hours": 1.0472833333333333
+      },
+      "eligible": {
+        "samples": 395,
+        "seconds": 3770.22,
+        "hours": 1.0472833333333333
+      },
+      "used": {
+        "samples": 395,
+        "seconds": 3770.22,
+        "hours": 1.0472833333333333
+      },
+      "excluded_samples": 0,
+      "excluded_seconds": 0.0
+    },
+    "versions": {
+      "torch": "2.11.0+cu128",
+      "espnet": "202610.post2",
+      "numpy": "2.5.4",
+      "soundfile": "0.14.0"
+    }
+  },
+  "parameters": {
+    "total": 101920292,
+    "trainable": 101920292
+  },
+  "runtime": {
+    "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+    "cuda_build": "12.8"
+  },
+  "request": {
+    "target_epochs": 10,
+    "resume": false,
+    "train_manifest": "/home/yiwei/18781proj/owsm-low-resource-asr/configs/data/gl_es/train_full.jsonl",
+    "valid_manifest": "/home/yiwei/18781proj/owsm-low-resource-asr/configs/data/gl_es/validation.jsonl"
+  },
+  "completed_epochs": 10,
+  "best_validation_loss": 33.213367035419125,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 44.900999357641126,
+      "valid_loss": 39.55336413685279,
+      "train_seconds": 341.2106167720001,
+      "validation_seconds": 14.153078959999903,
+      "gpu_peak_allocated_bytes": 2353365504,
+      "gpu_peak_reserved_bytes": 3120562176
+    },
+    {
+      "epoch": 2,
+      "train_loss": 34.74095672692524,
+      "valid_loss": 36.1125440893294,
+      "train_seconds": 349.0235922290001,
+      "validation_seconds": 14.150835724999979,
+      "gpu_peak_allocated_bytes": 2350444032,
+      "gpu_peak_reserved_bytes": 3120562176
+    },
+    {
+      "epoch": 3,
+      "train_loss": 30.100216998128356,
+      "valid_loss": 34.545067827007436,
+      "train_seconds": 341.00242264200006,
+      "validation_seconds": 14.281832162999763,
+      "gpu_peak_allocated_bytes": 2353012224,
+      "gpu_peak_reserved_bytes": 3120562176
+    },
+    {
+      "epoch": 4,
+      "train_loss": 27.162950337974983,
+      "valid_loss": 33.756938737555394,
+      "train_seconds": 340.43603073899976,
+      "validation_seconds": 14.400189193999722,
+      "gpu_peak_allocated_bytes": 2353211904,
+      "gpu_peak_reserved_bytes": 3120562176
+    },
+    {
+      "epoch": 5,
+      "train_loss": 25.01971274691102,
+      "valid_loss": 33.53477525047109,
+      "train_seconds": 339.9231661020003,
+      "validation_seconds": 14.97956160700005,
+      "gpu_peak_allocated_bytes": 2350530048,
+      "gpu_peak_reserved_bytes": 3122659328
+    },
+    {
+      "epoch": 6,
+      "train_loss": 22.737309768727425,
+      "valid_loss": 33.326938443546055,
+      "train_seconds": 336.2601512890001,
+      "validation_seconds": 15.163426696999977,
+      "gpu_peak_allocated_bytes": 2352110592,
+      "gpu_peak_reserved_bytes": 3122659328
+    },
+    {
+      "epoch": 7,
+      "train_loss": 21.638222234037457,
+      "valid_loss": 33.213367035419125,
+      "train_seconds": 336.8373544860001,
+      "validation_seconds": 15.383784476999608,
+      "gpu_peak_allocated_bytes": 2350374912,
+      "gpu_peak_reserved_bytes": 3122659328
+    },
+    {
+      "epoch": 8,
+      "train_loss": 20.246564251436702,
+      "valid_loss": 33.456186820585515,
+      "train_seconds": 341.62012081999956,
+      "validation_seconds": 15.36405889300022,
+      "gpu_peak_allocated_bytes": 2353070592,
+      "gpu_peak_reserved_bytes": 3122659328
+    },
+    {
+      "epoch": 9,
+      "train_loss": 18.77579042723997,
+      "valid_loss": 33.70417977526218,
+      "train_seconds": 346.70799542499935,
+      "validation_seconds": 14.643064976999995,
+      "gpu_peak_allocated_bytes": 2351360512,
+      "gpu_peak_reserved_bytes": 3122659328
+    },
+    {
+      "epoch": 10,
+      "train_loss": 18.469097096832826,
+      "valid_loss": 33.91075739106046,
+      "train_seconds": 348.63283209600013,
+      "validation_seconds": 14.45182350199957,
+      "gpu_peak_allocated_bytes": 2350867968,
+      "gpu_peak_reserved_bytes": 3122659328
+    }
+  ],
+  "train_seconds": 3421.6542825999995,
+  "validation_seconds": 146.9716561949988,
+  "gpu_peak_allocated_bytes": 2353365504,
+  "gpu_peak_reserved_bytes": 3122659328
+}

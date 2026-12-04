@@ -1,0 +1,1815 @@
+{
+  "language": "sw_ke",
+  "target_epochs": 10,
+  "suite": {
+    "started_at": "2026-11-19T15:04:17.663479-05:00",
+    "target_epochs": 10,
+    "language": "sw_ke",
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "tasks": [
+      {
+        "name": "sw_ke_lora_1h_20261119",
+        "method": "lora",
+        "regime": "1h",
+        "lr": 0.0001,
+        "output_dir": "results/train/sw_ke_lora_1h_20261119",
+        "log": "logs/train_sw_ke_lora_1h_20261119.log",
+        "status": "reused_completed",
+        "initial_epochs": 10,
+        "completed_epochs": 10,
+        "best_epoch": 10,
+        "best_validation_loss": 49.17842937197004
+      },
+      {
+        "name": "sw_ke_full_ft_1h_20261119",
+        "method": "full_ft",
+        "regime": "1h",
+        "lr": 1e-05,
+        "output_dir": "results/train/sw_ke_full_ft_1h_20261119",
+        "log": "logs/train_sw_ke_full_ft_1h_20261119.log",
+        "status": "completed",
+        "initial_epochs": 0,
+        "started_at": "2026-11-19T15:04:17.675612-05:00",
+        "argv": [
+          "/home/houtian/Desktop/repos/18781/owsm-low-resource-asr/.venv/bin/python",
+          "-u",
+          "-m",
+          "src.train",
+          "--config",
+          "configs/full_ft.yaml",
+          "--lang",
+          "sw_ke",
+          "--train-manifest",
+          "configs/data/sw_ke/train_1h.jsonl",
+          "--valid-manifest",
+          "configs/data/sw_ke/validation.jsonl",
+          "--output-dir",
+          "results/train/sw_ke_full_ft_1h_20261119",
+          "--epochs",
+          "10",
+          "--batch-size",
+          "1",
+          "--lr",
+          "1e-05",
+          "--seed",
+          "42",
+          "--threads",
+          "4"
+        ],
+        "ended_at": "2026-11-19T15:06:50.085830-05:00",
+        "command_wall_seconds": 152.37987710800007,
+        "returncode": 0,
+        "completed_epochs": 10,
+        "best_epoch": 10,
+        "best_validation_loss": 45.726153659820554
+      },
+      {
+        "name": "sw_ke_adapter_1h_20261119",
+        "method": "adapter",
+        "regime": "1h",
+        "lr": 0.0001,
+        "output_dir": "results/train/sw_ke_adapter_1h_20261119",
+        "log": "logs/train_sw_ke_adapter_1h_20261119.log",
+        "status": "completed",
+        "initial_epochs": 5,
+        "started_at": "2026-11-19T15:06:50.086430-05:00",
+        "argv": [
+          "/home/houtian/Desktop/repos/18781/owsm-low-resource-asr/.venv/bin/python",
+          "-u",
+          "-m",
+          "src.train",
+          "--config",
+          "configs/adapter.yaml",
+          "--lang",
+          "sw_ke",
+          "--train-manifest",
+          "configs/data/sw_ke/train_1h.jsonl",
+          "--valid-manifest",
+          "configs/data/sw_ke/validation.jsonl",
+          "--output-dir",
+          "results/train/sw_ke_adapter_1h_20261119",
+          "--epochs",
+          "10",
+          "--batch-size",
+          "1",
+          "--lr",
+          "0.0001",
+          "--seed",
+          "42",
+          "--threads",
+          "4",
+          "--resume"
+        ],
+        "ended_at": "2026-11-19T15:07:46.422112-05:00",
+        "command_wall_seconds": 56.32958995300032,
+        "returncode": 0,
+        "completed_epochs": 10,
+        "best_epoch": 10,
+        "best_validation_loss": 47.539698101225355
+      },
+      {
+        "name": "sw_ke_full_ft_full_20261119",
+        "method": "full_ft",
+        "regime": "full",
+        "lr": 1e-05,
+        "output_dir": "results/train/sw_ke_full_ft_full_20261119",
+        "log": "logs/train_sw_ke_full_ft_full_20261119.log",
+        "status": "completed",
+        "initial_epochs": 0,
+        "started_at": "2026-11-19T15:07:46.428252-05:00",
+        "argv": [
+          "/home/houtian/Desktop/repos/18781/owsm-low-resource-asr/.venv/bin/python",
+          "-u",
+          "-m",
+          "src.train",
+          "--config",
+          "configs/full_ft.yaml",
+          "--lang",
+          "sw_ke",
+          "--train-manifest",
+          "configs/data/sw_ke/train_full.jsonl",
+          "--valid-manifest",
+          "configs/data/sw_ke/validation.jsonl",
+          "--output-dir",
+          "results/train/sw_ke_full_ft_full_20261119",
+          "--epochs",
+          "10",
+          "--batch-size",
+          "1",
+          "--lr",
+          "1e-05",
+          "--seed",
+          "42",
+          "--threads",
+          "4"
+        ],
+        "ended_at": "2026-11-19T15:31:28.554858-05:00",
+        "command_wall_seconds": 1422.1261839229974,
+        "returncode": 0,
+        "completed_epochs": 10,
+        "best_epoch": 10,
+        "best_validation_loss": 34.95893390065148
+      },
+      {
+        "name": "sw_ke_lora_full_20261119",
+        "method": "lora",
+        "regime": "full",
+        "lr": 0.0001,
+        "output_dir": "results/train/sw_ke_lora_full_20261119",
+        "log": "logs/train_sw_ke_lora_full_20261119.log",
+        "status": "completed",
+        "initial_epochs": 0,
+        "started_at": "2026-11-19T15:31:28.555495-05:00",
+        "argv": [
+          "/home/houtian/Desktop/repos/18781/owsm-low-resource-asr/.venv/bin/python",
+          "-u",
+          "-m",
+          "src.train",
+          "--config",
+          "configs/lora.yaml",
+          "--lang",
+          "sw_ke",
+          "--train-manifest",
+          "configs/data/sw_ke/train_full.jsonl",
+          "--valid-manifest",
+          "configs/data/sw_ke/validation.jsonl",
+          "--output-dir",
+          "results/train/sw_ke_lora_full_20261119",
+          "--epochs",
+          "10",
+          "--batch-size",
+          "1",
+          "--lr",
+          "0.0001",
+          "--seed",
+          "42",
+          "--threads",
+          "4"
+        ],
+        "ended_at": "2026-11-19T15:49:12.270904-05:00",
+        "command_wall_seconds": 1063.7068088029991,
+        "returncode": 0,
+        "completed_epochs": 10,
+        "best_epoch": 10,
+        "best_validation_loss": 44.60933863776071
+      },
+      {
+        "name": "sw_ke_adapter_full_20261119",
+        "method": "adapter",
+        "regime": "full",
+        "lr": 0.0001,
+        "output_dir": "results/train/sw_ke_adapter_full_20261119",
+        "log": "logs/train_sw_ke_adapter_full_20261119.log",
+        "status": "completed",
+        "initial_epochs": 5,
+        "started_at": "2026-11-19T15:49:12.271705-05:00",
+        "argv": [
+          "/home/houtian/Desktop/repos/18781/owsm-low-resource-asr/.venv/bin/python",
+          "-u",
+          "-m",
+          "src.train",
+          "--config",
+          "configs/adapter.yaml",
+          "--lang",
+          "sw_ke",
+          "--train-manifest",
+          "configs/data/sw_ke/train_full.jsonl",
+          "--valid-manifest",
+          "configs/data/sw_ke/validation.jsonl",
+          "--output-dir",
+          "results/train/sw_ke_adapter_full_20261119",
+          "--epochs",
+          "10",
+          "--batch-size",
+          "1",
+          "--lr",
+          "0.0001",
+          "--seed",
+          "42",
+          "--threads",
+          "4",
+          "--resume"
+        ],
+        "ended_at": "2026-11-19T15:57:04.132640-05:00",
+        "command_wall_seconds": 471.8523731630012,
+        "returncode": 0,
+        "completed_epochs": 10,
+        "best_epoch": 10,
+        "best_validation_loss": 39.46830784252712
+      }
+    ],
+    "status": "completed",
+    "ended_at": "2026-11-19T15:57:04.133282-05:00"
+  },
+  "source_provenance": {
+    "git_head": "400e80db1ed4d17b363439b3cfbda6e7191768f3",
+    "files": {
+      "configs/adapter.yaml": "6da61b49f10134204af7a8719fcf21eb47793092cc5ffc773599ce4b09e41c51",
+      "configs/base.yaml": "6b9d139962a3c02eafb52731003e30068d1b09f8bcccbd1c88f370439ac7e3fc",
+      "configs/data/sw_ke/train_1h.jsonl": "8de253a1c04de52ec87b62f382f10cac05c6cefba8e43b59c9a19ef3a2d9082b",
+      "configs/data/sw_ke/train_full.jsonl": "e7936bf1d0025ed7bc3137a50cdc34979f5b71387f948317ee14cdd36e6d0d94",
+      "configs/data/sw_ke/validation.jsonl": "444147a52cde2ce51330657b24bfcbd871a9939e88f32706d2c0a57bbbc16582",
+      "configs/full_ft.yaml": "2d7484c33571e7c9739afb4c6fde0e97669fc042459f1ad1ed8c7d2a80679190",
+      "configs/lora.yaml": "b3ecbb17938afe5365d64d07872c1dfc587c0ea7da2ad93ace66de412a582425",
+      "requirements-linux-cu128.lock.txt": "a20f5a7a5f9f77f989e261b7328307226b993be97e4deefa68903e73cbb079ad",
+      "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/env_check.py": "8a2f34d0b34c844740f205f5c7ed41c5d2d4143a73fe9cae304c233d5d91cc25",
+      "src/evaluate.py": "dae04ee6ff3b12b99f42da03cbf9348980623c11ee891fe0e129dee1a63a298c",
+      "src/infer.py": "e3c544b0359427d0c301ecc22e7c4e6e4b1501c073587bbc04698f3d4da50352",
+      "src/inspect_model.py": "998d1e7dbfcf65ec976746fd034a0b7b0c5c61299ea6c05f278cef23ac8a4e2e",
+      "src/methods/__init__.py": "f9dabebf38fa0a6bc0da539f7338197ecfe7aeb7cf7331e5fbe1be6d6cbc5267",
+      "src/methods/adapter.py": "13eb42f38f14b20d135558fe2ceba826549e744fd2ebed717e9b4304ffba9223",
+      "src/methods/full_ft.py": "7b38bb48a6821ee0e0dbe8451aceb49108a576496378bfa3820aa309c5ae5daf",
+      "src/methods/lora.py": "bbe3cb8ae3823272ca59dc173da8f711478f3036e379ff0adbb3786bbe258fe6",
+      "src/train.py": "df4c02a4a01f9e942cb9909c6934fc4ae14ead599d274530bd5c407c01339ad9",
+      "src/training_data.py": "41d6172c121d9b58ad95c6702303a1ec1265d6b20140fc81815073b21a69ab81",
+      "src/training_state.py": "7826f0d4965ca2e7f8a7a6ee4c8c756f11635f5ebfc64d00e6a3cffabdd8e9e2"
+    },
+    "prepared_at": "2026-11-19T15:03:30.501027-05:00"
+  },
+  "source_snapshot": "results/source_snapshots/sw_ke_suite_20261119",
+  "runs": [
+    {
+      "execution": {
+        "name": "sw_ke_full_ft_1h_20261119",
+        "method": "full_ft",
+        "regime": "1h",
+        "lr": 1e-05,
+        "output_dir": "results/train/sw_ke_full_ft_1h_20261119",
+        "log": "logs/train_sw_ke_full_ft_1h_20261119.log",
+        "status": "completed",
+        "initial_epochs": 0,
+        "started_at": "2026-11-19T15:04:17.675612-05:00",
+        "argv": [
+          "/home/houtian/Desktop/repos/18781/owsm-low-resource-asr/.venv/bin/python",
+          "-u",
+          "-m",
+          "src.train",
+          "--config",
+          "configs/full_ft.yaml",
+          "--lang",
+          "sw_ke",
+          "--train-manifest",
+          "configs/data/sw_ke/train_1h.jsonl",
+          "--valid-manifest",
+          "configs/data/sw_ke/validation.jsonl",
+          "--output-dir",
+          "results/train/sw_ke_full_ft_1h_20261119",
+          "--epochs",
+          "10",
+          "--batch-size",
+          "1",
+          "--lr",
+          "1e-05",
+          "--seed",
+          "42",
+          "--threads",
+          "4"
+        ],
+        "ended_at": "2026-11-19T15:06:50.085830-05:00",
+        "command_wall_seconds": 152.37987710800007,
+        "returncode": 0,
+        "completed_epochs": 10,
+        "best_epoch": 10,
+        "best_validation_loss": 45.726153659820554
+      },
+      "training": {
+        "config": {
+          "model_tag": "espnet/owsm_v4_base_102M",
+          "method": "full_ft",
+          "language": "sw_ke",
+          "seed": 42,
+          "batch_size": 1,
+          "lr": 1e-05,
+          "threads": 4,
+          "max_train_samples": null,
+          "max_valid_samples": null,
+          "device": "cuda",
+          "dtype": "float32",
+          "optimizer": "AdamW",
+          "weight_decay": 0.01,
+          "gradient_clip_norm": 5.0,
+          "audio_policy": "right_pad_30s_v1",
+          "max_seconds": 30.0,
+          "train": {
+            "manifest_sha256": "8de253a1c04de52ec87b62f382f10cac05c6cefba8e43b59c9a19ef3a2d9082b",
+            "effective_sha256": "d1f754fcaf02e3edc0f8b5cf655cb5e7fe6cfae555ea26663e224c8ee02e36a6",
+            "raw": {
+              "samples": 234,
+              "seconds": 3598.8600000000006,
+              "hours": 0.9996833333333335
+            },
+            "eligible": {
+              "samples": 234,
+              "seconds": 3598.8600000000006,
+              "hours": 0.9996833333333335
+            },
+            "used": {
+              "samples": 234,
+              "seconds": 3598.8600000000006,
+              "hours": 0.9996833333333335
+            },
+            "excluded_samples": 0,
+            "excluded_seconds": 0.0
+          },
+          "validation": {
+            "manifest_sha256": "444147a52cde2ce51330657b24bfcbd871a9939e88f32706d2c0a57bbbc16582",
+            "effective_sha256": "1fd941c41dcc2ffeb2fed38cdbf17d10aa80f70cef5a1ae088739e41ace73b9e",
+            "raw": {
+              "samples": 211,
+              "seconds": 2886.0599999999995,
+              "hours": 0.8016833333333332
+            },
+            "eligible": {
+              "samples": 210,
+              "seconds": 2843.64,
+              "hours": 0.7898999999999999
+            },
+            "used": {
+              "samples": 210,
+              "seconds": 2843.64,
+              "hours": 0.7898999999999999
+            },
+            "excluded_samples": 1,
+            "excluded_seconds": 42.41999999999962
+          },
+          "versions": {
+            "torch": "2.8.0+cu128",
+            "espnet": "202511",
+            "numpy": "2.2.6",
+            "soundfile": "0.14.0"
+          }
+        },
+        "parameters": {
+          "total": 101920292,
+          "trainable": 101920292
+        },
+        "runtime": {
+          "gpu": "NVIDIA GeForce RTX 5090",
+          "cuda_build": "12.8"
+        },
+        "request": {
+          "target_epochs": 10,
+          "resume": false,
+          "train_manifest": "/home/houtian/Desktop/repos/18781/owsm-low-resource-asr/configs/data/sw_ke/train_1h.jsonl",
+          "valid_manifest": "/home/houtian/Desktop/repos/18781/owsm-low-resource-asr/configs/data/sw_ke/validation.jsonl"
+        },
+        "completed_epochs": 10,
+        "best_validation_loss": 45.726153659820554,
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 64.24838991246672,
+            "valid_loss": 50.53286242257981,
+            "train_seconds": 10.863264601000992,
+            "validation_seconds": 2.2768360690006375,
+            "gpu_peak_allocated_bytes": 2346955264,
+            "gpu_peak_reserved_bytes": 2770337792
+          },
+          {
+            "epoch": 2,
+            "train_loss": 55.844806793408516,
+            "valid_loss": 48.18296197255452,
+            "train_seconds": 10.61198977300046,
+            "validation_seconds": 2.309750513999461,
+            "gpu_peak_allocated_bytes": 2341812736,
+            "gpu_peak_reserved_bytes": 2772434944
+          },
+          {
+            "epoch": 3,
+            "train_loss": 51.66968131269145,
+            "valid_loss": 47.28473454884121,
+            "train_seconds": 10.624998437999238,
+            "validation_seconds": 2.2764295850010967,
+            "gpu_peak_allocated_bytes": 2345336832,
+            "gpu_peak_reserved_bytes": 2772434944
+          },
+          {
+            "epoch": 4,
+            "train_loss": 49.0045939103151,
+            "valid_loss": 46.78020002047221,
+            "train_seconds": 10.555362724999213,
+            "validation_seconds": 2.278744948000167,
+            "gpu_peak_allocated_bytes": 2343317504,
+            "gpu_peak_reserved_bytes": 2772434944
+          },
+          {
+            "epoch": 5,
+            "train_loss": 46.3367152886513,
+            "valid_loss": 46.459352055050076,
+            "train_seconds": 10.541171861999828,
+            "validation_seconds": 2.2983245350005745,
+            "gpu_peak_allocated_bytes": 2346434560,
+            "gpu_peak_reserved_bytes": 2774532096
+          },
+          {
+            "epoch": 6,
+            "train_loss": 44.92435685997335,
+            "valid_loss": 46.14141815730503,
+            "train_seconds": 10.424145688999488,
+            "validation_seconds": 2.268591683001432,
+            "gpu_peak_allocated_bytes": 2343732224,
+            "gpu_peak_reserved_bytes": 2774532096
+          },
+          {
+            "epoch": 7,
+            "train_loss": 42.59976302456652,
+            "valid_loss": 45.851078821363906,
+            "train_seconds": 10.552300325998658,
+            "validation_seconds": 2.287313749999157,
+            "gpu_peak_allocated_bytes": 2344570368,
+            "gpu_peak_reserved_bytes": 2774532096
+          },
+          {
+            "epoch": 8,
+            "train_loss": 41.16228964389899,
+            "valid_loss": 45.813814617338636,
+            "train_seconds": 10.614474037000036,
+            "validation_seconds": 2.2813530250004987,
+            "gpu_peak_allocated_bytes": 2346105856,
+            "gpu_peak_reserved_bytes": 2774532096
+          },
+          {
+            "epoch": 9,
+            "train_loss": 40.03964010568765,
+            "valid_loss": 45.73873795554751,
+            "train_seconds": 10.575277362999259,
+            "validation_seconds": 2.2887613120001333,
+            "gpu_peak_allocated_bytes": 2343849472,
+            "gpu_peak_reserved_bytes": 2774532096
+          },
+          {
+            "epoch": 10,
+            "train_loss": 37.09519881774218,
+            "valid_loss": 45.726153659820554,
+            "train_seconds": 10.618868915998974,
+            "validation_seconds": 2.2985142180004914,
+            "gpu_peak_allocated_bytes": 2344469504,
+            "gpu_peak_reserved_bytes": 2774532096
+          }
+        ],
+        "train_seconds": 105.98185372999615,
+        "validation_seconds": 22.86461963900365,
+        "gpu_peak_allocated_bytes": 2346955264,
+        "gpu_peak_reserved_bytes": 2774532096
+      },
+      "verification": {
+        "name": "sw_ke_full_ft_1h_20261119",
+        "best_checkpoint": "results/train/sw_ke_full_ft_1h_20261119/best.pt",
+        "metadata": {
+          "sha256": "9599e4e0ce356dd116fcdd11344132eeb46d0361f53c851376bc2acba3cc437e",
+          "method": "full_ft",
+          "training_language": "sw_ke",
+          "epoch": 10
+        },
+        "optimizer_steps": [
+          2340
+        ],
+        "last_epoch": 10,
+        "all_checkpoint_tensors_finite": true,
+        "shared_evaluator_strict_loading": true,
+        "trainable_parameter_selection_correct": true,
+        "frozen_pretrained_tensors_equal": null,
+        "full_ft_changed_tensor_count": 401,
+        "decode_check": {
+          "samples": 1,
+          "full_manifest": false,
+          "language": "sw_ke",
+          "device": "cuda",
+          "beam_size": 5,
+          "id": 1999,
+          "reference": "katika miaka yote ya 1960 brzezinski alimfanyia kazi john f. kennedy kama mshauri wake na pia utawala wa lyndon b. johnson",
+          "hypothesis": "katika miaka yote ya elfu moja mia tisa sitini jenziski aliinfanya kazi john f kened kama msha ulvake na pia utawala wa leo nod bee johnson"
+        }
+      }
+    },
+    {
+      "execution": {
+        "name": "sw_ke_full_ft_full_20261119",
+        "method": "full_ft",
+        "regime": "full",
+        "lr": 1e-05,
+        "output_dir": "results/train/sw_ke_full_ft_full_20261119",
+        "log": "logs/train_sw_ke_full_ft_full_20261119.log",
+        "status": "completed",
+        "initial_epochs": 0,
+        "started_at": "2026-11-19T15:07:46.428252-05:00",
+        "argv": [
+          "/home/houtian/Desktop/repos/18781/owsm-low-resource-asr/.venv/bin/python",
+          "-u",
+          "-m",
+          "src.train",
+          "--config",
+          "configs/full_ft.yaml",
+          "--lang",
+          "sw_ke",
+          "--train-manifest",
+          "configs/data/sw_ke/train_full.jsonl",
+          "--valid-manifest",
+          "configs/data/sw_ke/validation.jsonl",
+          "--output-dir",
+          "results/train/sw_ke_full_ft_full_20261119",
+          "--epochs",
+          "10",
+          "--batch-size",
+          "1",
+          "--lr",
+          "1e-05",
+          "--seed",
+          "42",
+          "--threads",
+          "4"
+        ],
+        "ended_at": "2026-11-19T15:31:28.554858-05:00",
+        "command_wall_seconds": 1422.1261839229974,
+        "returncode": 0,
+        "completed_epochs": 10,
+        "best_epoch": 10,
+        "best_validation_loss": 34.95893390065148
+      },
+      "training": {
+        "config": {
+          "model_tag": "espnet/owsm_v4_base_102M",
+          "method": "full_ft",
+          "language": "sw_ke",
+          "seed": 42,
+          "batch_size": 1,
+          "lr": 1e-05,
+          "threads": 4,
+          "max_train_samples": null,
+          "max_valid_samples": null,
+          "device": "cuda",
+          "dtype": "float32",
+          "optimizer": "AdamW",
+          "weight_decay": 0.01,
+          "gradient_clip_norm": 5.0,
+          "audio_policy": "right_pad_30s_v1",
+          "max_seconds": 30.0,
+          "train": {
+            "manifest_sha256": "e7936bf1d0025ed7bc3137a50cdc34979f5b71387f948317ee14cdd36e6d0d94",
+            "effective_sha256": "4154fc459c981aaeb3de98e6de22a0709cc2f21b16b99f462c1f8465d1ff0e20",
+            "raw": {
+              "samples": 3070,
+              "seconds": 48495.78000000006,
+              "hours": 13.471050000000016
+            },
+            "eligible": {
+              "samples": 2998,
+              "seconds": 45885.90000000006,
+              "hours": 12.74608333333335
+            },
+            "used": {
+              "samples": 2998,
+              "seconds": 45885.90000000006,
+              "hours": 12.74608333333335
+            },
+            "excluded_samples": 72,
+            "excluded_seconds": 2609.8799999999974
+          },
+          "validation": {
+            "manifest_sha256": "444147a52cde2ce51330657b24bfcbd871a9939e88f32706d2c0a57bbbc16582",
+            "effective_sha256": "1fd941c41dcc2ffeb2fed38cdbf17d10aa80f70cef5a1ae088739e41ace73b9e",
+            "raw": {
+              "samples": 211,
+              "seconds": 2886.0599999999995,
+              "hours": 0.8016833333333332
+            },
+            "eligible": {
+              "samples": 210,
+              "seconds": 2843.64,
+              "hours": 0.7898999999999999
+            },
+            "used": {
+              "samples": 210,
+              "seconds": 2843.64,
+              "hours": 0.7898999999999999
+            },
+            "excluded_samples": 1,
+            "excluded_seconds": 42.41999999999962
+          },
+          "versions": {
+            "torch": "2.8.0+cu128",
+            "espnet": "202511",
+            "numpy": "2.2.6",
+            "soundfile": "0.14.0"
+          }
+        },
+        "parameters": {
+          "total": 101920292,
+          "trainable": 101920292
+        },
+        "runtime": {
+          "gpu": "NVIDIA GeForce RTX 5090",
+          "cuda_build": "12.8"
+        },
+        "request": {
+          "target_epochs": 10,
+          "resume": false,
+          "train_manifest": "/home/houtian/Desktop/repos/18781/owsm-low-resource-asr/configs/data/sw_ke/train_full.jsonl",
+          "valid_manifest": "/home/houtian/Desktop/repos/18781/owsm-low-resource-asr/configs/data/sw_ke/validation.jsonl"
+        },
+        "completed_epochs": 10,
+        "best_validation_loss": 34.95893390065148,
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 51.34864511642558,
+            "valid_loss": 42.061929759525114,
+            "train_seconds": 144.2431823730003,
+            "validation_seconds": 2.334479413999361,
+            "gpu_peak_allocated_bytes": 2349919232,
+            "gpu_peak_reserved_bytes": 2774532096
+          },
+          {
+            "epoch": 2,
+            "train_loss": 42.94239191884912,
+            "valid_loss": 39.069746278581164,
+            "train_seconds": 137.88834049899924,
+            "validation_seconds": 2.3155945729995437,
+            "gpu_peak_allocated_bytes": 2353513472,
+            "gpu_peak_reserved_bytes": 2774532096
+          },
+          {
+            "epoch": 3,
+            "train_loss": 38.620323338693105,
+            "valid_loss": 37.7173202923366,
+            "train_seconds": 137.70696447699993,
+            "validation_seconds": 2.2999471109997103,
+            "gpu_peak_allocated_bytes": 2354128896,
+            "gpu_peak_reserved_bytes": 2774532096
+          },
+          {
+            "epoch": 4,
+            "train_loss": 35.308085884707545,
+            "valid_loss": 36.72486504827227,
+            "train_seconds": 136.74258534699948,
+            "validation_seconds": 2.3638168899997254,
+            "gpu_peak_allocated_bytes": 2352014336,
+            "gpu_peak_reserved_bytes": 2774532096
+          },
+          {
+            "epoch": 5,
+            "train_loss": 33.20335302041164,
+            "valid_loss": 35.98365865207854,
+            "train_seconds": 137.4809202510005,
+            "validation_seconds": 2.2708976039994013,
+            "gpu_peak_allocated_bytes": 2349248000,
+            "gpu_peak_reserved_bytes": 2774532096
+          },
+          {
+            "epoch": 6,
+            "train_loss": 31.007481831522924,
+            "valid_loss": 35.67242501122611,
+            "train_seconds": 135.97949050100033,
+            "validation_seconds": 2.333268248999957,
+            "gpu_peak_allocated_bytes": 2355421696,
+            "gpu_peak_reserved_bytes": 2774532096
+          },
+          {
+            "epoch": 7,
+            "train_loss": 29.30784790252669,
+            "valid_loss": 35.498949499357316,
+            "train_seconds": 137.1118690000003,
+            "validation_seconds": 2.2871486120002373,
+            "gpu_peak_allocated_bytes": 2350521856,
+            "gpu_peak_reserved_bytes": 2774532096
+          },
+          {
+            "epoch": 8,
+            "train_loss": 27.882953653779325,
+            "valid_loss": 35.248904930977595,
+            "train_seconds": 135.82045601200116,
+            "validation_seconds": 2.2481739750000997,
+            "gpu_peak_allocated_bytes": 2349289472,
+            "gpu_peak_reserved_bytes": 2774532096
+          },
+          {
+            "epoch": 9,
+            "train_loss": 26.477611803746047,
+            "valid_loss": 35.170133384068805,
+            "train_seconds": 135.1348130189981,
+            "validation_seconds": 2.2561595779989148,
+            "gpu_peak_allocated_bytes": 2350169600,
+            "gpu_peak_reserved_bytes": 2774532096
+          },
+          {
+            "epoch": 10,
+            "train_loss": 25.342309508703803,
+            "valid_loss": 34.95893390065148,
+            "train_seconds": 136.8727220059991,
+            "validation_seconds": 2.302801032001298,
+            "gpu_peak_allocated_bytes": 2349675008,
+            "gpu_peak_reserved_bytes": 2774532096
+          }
+        ],
+        "train_seconds": 1374.9813434849984,
+        "validation_seconds": 23.01228703799825,
+        "gpu_peak_allocated_bytes": 2355421696,
+        "gpu_peak_reserved_bytes": 2774532096
+      },
+      "verification": {
+        "name": "sw_ke_full_ft_full_20261119",
+        "best_checkpoint": "results/train/sw_ke_full_ft_full_20261119/best.pt",
+        "metadata": {
+          "sha256": "2c099fc451367493d0118e80fdc4abe22e1cc16d9ca82ddac243063265252b33",
+          "method": "full_ft",
+          "training_language": "sw_ke",
+          "epoch": 10
+        },
+        "optimizer_steps": [
+          29980
+        ],
+        "last_epoch": 10,
+        "all_checkpoint_tensors_finite": true,
+        "shared_evaluator_strict_loading": true,
+        "trainable_parameter_selection_correct": true,
+        "frozen_pretrained_tensors_equal": null,
+        "full_ft_changed_tensor_count": 401,
+        "decode_check": {
+          "samples": 1,
+          "full_manifest": false,
+          "language": "sw_ke",
+          "device": "cuda",
+          "beam_size": 5,
+          "id": 1999,
+          "reference": "katika miaka yote ya 1960 brzezinski alimfanyia kazi john f. kennedy kama mshauri wake na pia utawala wa lyndon b. johnson",
+          "hypothesis": "katika miaka yote ya 1970 jinziski aliinfanya kazi john efkenedi kama mshauri wake na pia utawala wa leo node begeanson"
+        }
+      }
+    },
+    {
+      "execution": {
+        "name": "sw_ke_lora_1h_20261119",
+        "method": "lora",
+        "regime": "1h",
+        "lr": 0.0001,
+        "output_dir": "results/train/sw_ke_lora_1h_20261119",
+        "log": "logs/train_sw_ke_lora_1h_20261119.log",
+        "status": "reused_completed",
+        "initial_epochs": 10,
+        "completed_epochs": 10,
+        "best_epoch": 10,
+        "best_validation_loss": 49.17842937197004
+      },
+      "training": {
+        "config": {
+          "model_tag": "espnet/owsm_v4_base_102M",
+          "method": "lora",
+          "language": "sw_ke",
+          "seed": 42,
+          "batch_size": 1,
+          "lr": 0.0001,
+          "threads": 4,
+          "max_train_samples": null,
+          "max_valid_samples": null,
+          "device": "cuda",
+          "dtype": "float32",
+          "optimizer": "AdamW",
+          "weight_decay": 0.01,
+          "gradient_clip_norm": 5.0,
+          "audio_policy": "right_pad_30s_v1",
+          "max_seconds": 30.0,
+          "train": {
+            "manifest_sha256": "8de253a1c04de52ec87b62f382f10cac05c6cefba8e43b59c9a19ef3a2d9082b",
+            "effective_sha256": "d1f754fcaf02e3edc0f8b5cf655cb5e7fe6cfae555ea26663e224c8ee02e36a6",
+            "raw": {
+              "samples": 234,
+              "seconds": 3598.8600000000006,
+              "hours": 0.9996833333333335
+            },
+            "eligible": {
+              "samples": 234,
+              "seconds": 3598.8600000000006,
+              "hours": 0.9996833333333335
+            },
+            "used": {
+              "samples": 234,
+              "seconds": 3598.8600000000006,
+              "hours": 0.9996833333333335
+            },
+            "excluded_samples": 0,
+            "excluded_seconds": 0.0
+          },
+          "validation": {
+            "manifest_sha256": "444147a52cde2ce51330657b24bfcbd871a9939e88f32706d2c0a57bbbc16582",
+            "effective_sha256": "1fd941c41dcc2ffeb2fed38cdbf17d10aa80f70cef5a1ae088739e41ace73b9e",
+            "raw": {
+              "samples": 211,
+              "seconds": 2886.0599999999995,
+              "hours": 0.8016833333333332
+            },
+            "eligible": {
+              "samples": 210,
+              "seconds": 2843.64,
+              "hours": 0.7898999999999999
+            },
+            "used": {
+              "samples": 210,
+              "seconds": 2843.64,
+              "hours": 0.7898999999999999
+            },
+            "excluded_samples": 1,
+            "excluded_seconds": 42.41999999999962
+          },
+          "versions": {
+            "torch": "2.8.0+cu128",
+            "espnet": "202511",
+            "numpy": "2.2.6",
+            "soundfile": "0.14.0"
+          },
+          "method_options": {
+            "placement": "both",
+            "rank": 8,
+            "alpha": 16.0,
+            "dropout": 0.0
+          }
+        },
+        "parameters": {
+          "total": 102141476,
+          "trainable": 221184
+        },
+        "runtime": {
+          "gpu": "NVIDIA GeForce RTX 5090",
+          "cuda_build": "12.8"
+        },
+        "request": {
+          "target_epochs": 10,
+          "resume": false,
+          "train_manifest": "/home/houtian/Desktop/repos/18781/owsm-low-resource-asr/configs/data/sw_ke/train_1h.jsonl",
+          "valid_manifest": "/home/houtian/Desktop/repos/18781/owsm-low-resource-asr/configs/data/sw_ke/validation.jsonl"
+        },
+        "completed_epochs": 10,
+        "best_validation_loss": 49.17842937197004,
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 68.759026621142,
+            "valid_loss": 55.062958889915826,
+            "train_seconds": 8.964352193001105,
+            "validation_seconds": 2.7064486269991903,
+            "gpu_peak_allocated_bytes": 933610496,
+            "gpu_peak_reserved_bytes": 1350565888
+          },
+          {
+            "epoch": 2,
+            "train_loss": 62.38691552887615,
+            "valid_loss": 51.458863735198975,
+            "train_seconds": 8.11670289599897,
+            "validation_seconds": 2.4892418689996703,
+            "gpu_peak_allocated_bytes": 933787136,
+            "gpu_peak_reserved_bytes": 1350565888
+          },
+          {
+            "epoch": 3,
+            "train_loss": 59.87369721975082,
+            "valid_loss": 50.6835893994286,
+            "train_seconds": 7.867639079999208,
+            "validation_seconds": 2.464929044999735,
+            "gpu_peak_allocated_bytes": 934232064,
+            "gpu_peak_reserved_bytes": 1350565888
+          },
+          {
+            "epoch": 4,
+            "train_loss": 59.35680544274485,
+            "valid_loss": 50.21269585745675,
+            "train_seconds": 7.819114340998567,
+            "validation_seconds": 2.4643626250017405,
+            "gpu_peak_allocated_bytes": 934232064,
+            "gpu_peak_reserved_bytes": 1350565888
+          },
+          {
+            "epoch": 5,
+            "train_loss": 58.166156402001015,
+            "valid_loss": 49.93412055969238,
+            "train_seconds": 8.010412971998448,
+            "validation_seconds": 2.459102188000543,
+            "gpu_peak_allocated_bytes": 933204992,
+            "gpu_peak_reserved_bytes": 1352663040
+          },
+          {
+            "epoch": 6,
+            "train_loss": 58.43730518552992,
+            "valid_loss": 49.72273336592175,
+            "train_seconds": 8.012430435999704,
+            "validation_seconds": 2.5032075549988804,
+            "gpu_peak_allocated_bytes": 933754880,
+            "gpu_peak_reserved_bytes": 1352663040
+          },
+          {
+            "epoch": 7,
+            "train_loss": 57.881146638821335,
+            "valid_loss": 49.48492061524164,
+            "train_seconds": 7.86132978599926,
+            "validation_seconds": 2.4536359410012665,
+            "gpu_peak_allocated_bytes": 934174208,
+            "gpu_peak_reserved_bytes": 1352663040
+          },
+          {
+            "epoch": 8,
+            "train_loss": 57.60772688776,
+            "valid_loss": 49.390716707138786,
+            "train_seconds": 8.052482101998976,
+            "validation_seconds": 2.4767014989993186,
+            "gpu_peak_allocated_bytes": 934244352,
+            "gpu_peak_reserved_bytes": 1352663040
+          },
+          {
+            "epoch": 9,
+            "train_loss": 57.87467836926126,
+            "valid_loss": 49.285907318478536,
+            "train_seconds": 7.955685119000918,
+            "validation_seconds": 2.4585741899991262,
+            "gpu_peak_allocated_bytes": 933403648,
+            "gpu_peak_reserved_bytes": 1352663040
+          },
+          {
+            "epoch": 10,
+            "train_loss": 56.11687997671274,
+            "valid_loss": 49.17842937197004,
+            "train_seconds": 8.002664070001629,
+            "validation_seconds": 2.4747658840005897,
+            "gpu_peak_allocated_bytes": 933026816,
+            "gpu_peak_reserved_bytes": 1352663040
+          }
+        ],
+        "train_seconds": 80.66281299499678,
+        "validation_seconds": 24.95096942300006,
+        "gpu_peak_allocated_bytes": 934244352,
+        "gpu_peak_reserved_bytes": 1352663040
+      },
+      "verification": {
+        "name": "sw_ke_lora_1h_20261119",
+        "best_checkpoint": "results/train/sw_ke_lora_1h_20261119/best.pt",
+        "metadata": {
+          "sha256": "26e74b524a8638a5b67d247c051c827dae68a1ca9ecad7a5f11880607282a15d",
+          "method": "lora",
+          "training_language": "sw_ke",
+          "epoch": 10,
+          "method_options": {
+            "placement": "both",
+            "rank": 8,
+            "alpha": 16.0,
+            "dropout": 0.0
+          }
+        },
+        "optimizer_steps": [
+          2340
+        ],
+        "last_epoch": 10,
+        "all_checkpoint_tensors_finite": true,
+        "shared_evaluator_strict_loading": true,
+        "trainable_parameter_selection_correct": true,
+        "frozen_pretrained_tensors_equal": true,
+        "full_ft_changed_tensor_count": null,
+        "decode_check": {
+          "samples": 1,
+          "full_manifest": false,
+          "language": "sw_ke",
+          "device": "cuda",
+          "beam_size": 5,
+          "id": 1999,
+          "reference": "katika miaka yote ya 1960 brzezinski alimfanyia kazi john f. kennedy kama mshauri wake na pia utawala wa lyndon b. johnson",
+          "hypothesis": "katika miaka yote ya elfu moja mia tisa sitini jenziski alimfanya kazi john f kened kama mshaul wake na pia utawala wa leonod bee johnson"
+        }
+      }
+    },
+    {
+      "execution": {
+        "name": "sw_ke_lora_full_20261119",
+        "method": "lora",
+        "regime": "full",
+        "lr": 0.0001,
+        "output_dir": "results/train/sw_ke_lora_full_20261119",
+        "log": "logs/train_sw_ke_lora_full_20261119.log",
+        "status": "completed",
+        "initial_epochs": 0,
+        "started_at": "2026-11-19T15:31:28.555495-05:00",
+        "argv": [
+          "/home/houtian/Desktop/repos/18781/owsm-low-resource-asr/.venv/bin/python",
+          "-u",
+          "-m",
+          "src.train",
+          "--config",
+          "configs/lora.yaml",
+          "--lang",
+          "sw_ke",
+          "--train-manifest",
+          "configs/data/sw_ke/train_full.jsonl",
+          "--valid-manifest",
+          "configs/data/sw_ke/validation.jsonl",
+          "--output-dir",
+          "results/train/sw_ke_lora_full_20261119",
+          "--epochs",
+          "10",
+          "--batch-size",
+          "1",
+          "--lr",
+          "0.0001",
+          "--seed",
+          "42",
+          "--threads",
+          "4"
+        ],
+        "ended_at": "2026-11-19T15:49:12.270904-05:00",
+        "command_wall_seconds": 1063.7068088029991,
+        "returncode": 0,
+        "completed_epochs": 10,
+        "best_epoch": 10,
+        "best_validation_loss": 44.60933863776071
+      },
+      "training": {
+        "config": {
+          "model_tag": "espnet/owsm_v4_base_102M",
+          "method": "lora",
+          "language": "sw_ke",
+          "seed": 42,
+          "batch_size": 1,
+          "lr": 0.0001,
+          "threads": 4,
+          "max_train_samples": null,
+          "max_valid_samples": null,
+          "device": "cuda",
+          "dtype": "float32",
+          "optimizer": "AdamW",
+          "weight_decay": 0.01,
+          "gradient_clip_norm": 5.0,
+          "audio_policy": "right_pad_30s_v1",
+          "max_seconds": 30.0,
+          "train": {
+            "manifest_sha256": "e7936bf1d0025ed7bc3137a50cdc34979f5b71387f948317ee14cdd36e6d0d94",
+            "effective_sha256": "4154fc459c981aaeb3de98e6de22a0709cc2f21b16b99f462c1f8465d1ff0e20",
+            "raw": {
+              "samples": 3070,
+              "seconds": 48495.78000000006,
+              "hours": 13.471050000000016
+            },
+            "eligible": {
+              "samples": 2998,
+              "seconds": 45885.90000000006,
+              "hours": 12.74608333333335
+            },
+            "used": {
+              "samples": 2998,
+              "seconds": 45885.90000000006,
+              "hours": 12.74608333333335
+            },
+            "excluded_samples": 72,
+            "excluded_seconds": 2609.8799999999974
+          },
+          "validation": {
+            "manifest_sha256": "444147a52cde2ce51330657b24bfcbd871a9939e88f32706d2c0a57bbbc16582",
+            "effective_sha256": "1fd941c41dcc2ffeb2fed38cdbf17d10aa80f70cef5a1ae088739e41ace73b9e",
+            "raw": {
+              "samples": 211,
+              "seconds": 2886.0599999999995,
+              "hours": 0.8016833333333332
+            },
+            "eligible": {
+              "samples": 210,
+              "seconds": 2843.64,
+              "hours": 0.7898999999999999
+            },
+            "used": {
+              "samples": 210,
+              "seconds": 2843.64,
+              "hours": 0.7898999999999999
+            },
+            "excluded_samples": 1,
+            "excluded_seconds": 42.41999999999962
+          },
+          "versions": {
+            "torch": "2.8.0+cu128",
+            "espnet": "202511",
+            "numpy": "2.2.6",
+            "soundfile": "0.14.0"
+          },
+          "method_options": {
+            "placement": "both",
+            "rank": 8,
+            "alpha": 16.0,
+            "dropout": 0.0
+          }
+        },
+        "parameters": {
+          "total": 102141476,
+          "trainable": 221184
+        },
+        "runtime": {
+          "gpu": "NVIDIA GeForce RTX 5090",
+          "cuda_build": "12.8"
+        },
+        "request": {
+          "target_epochs": 10,
+          "resume": false,
+          "train_manifest": "/home/houtian/Desktop/repos/18781/owsm-low-resource-asr/configs/data/sw_ke/train_full.jsonl",
+          "valid_manifest": "/home/houtian/Desktop/repos/18781/owsm-low-resource-asr/configs/data/sw_ke/validation.jsonl"
+        },
+        "completed_epochs": 10,
+        "best_validation_loss": 44.60933863776071,
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 57.77292831251031,
+            "valid_loss": 48.553145474479315,
+            "train_seconds": 102.31551772600142,
+            "validation_seconds": 2.4492740259993298,
+            "gpu_peak_allocated_bytes": 942195200,
+            "gpu_peak_reserved_bytes": 1352663040
+          },
+          {
+            "epoch": 2,
+            "train_loss": 55.203873532386204,
+            "valid_loss": 47.50499386106219,
+            "train_seconds": 102.24529114300094,
+            "validation_seconds": 2.5878175789985107,
+            "gpu_peak_allocated_bytes": 942255616,
+            "gpu_peak_reserved_bytes": 1352663040
+          },
+          {
+            "epoch": 3,
+            "train_loss": 54.18626667007436,
+            "valid_loss": 47.04454367047264,
+            "train_seconds": 102.16030583700194,
+            "validation_seconds": 2.6129625760004274,
+            "gpu_peak_allocated_bytes": 943600128,
+            "gpu_peak_reserved_bytes": 1352663040
+          },
+          {
+            "epoch": 4,
+            "train_loss": 53.09059331017864,
+            "valid_loss": 46.47250832603091,
+            "train_seconds": 102.52529296300054,
+            "validation_seconds": 2.4352754920000734,
+            "gpu_peak_allocated_bytes": 945103360,
+            "gpu_peak_reserved_bytes": 1352663040
+          },
+          {
+            "epoch": 5,
+            "train_loss": 52.725064201463134,
+            "valid_loss": 46.10874503453572,
+            "train_seconds": 102.53346959700139,
+            "validation_seconds": 2.444690898999397,
+            "gpu_peak_allocated_bytes": 941904896,
+            "gpu_peak_reserved_bytes": 1352663040
+          },
+          {
+            "epoch": 6,
+            "train_loss": 51.738176752361476,
+            "valid_loss": 45.792970396223524,
+            "train_seconds": 101.5792118520003,
+            "validation_seconds": 2.428023497999675,
+            "gpu_peak_allocated_bytes": 941854208,
+            "gpu_peak_reserved_bytes": 1352663040
+          },
+          {
+            "epoch": 7,
+            "train_loss": 51.122046142041164,
+            "valid_loss": 45.61996950876145,
+            "train_seconds": 104.6073841519974,
+            "validation_seconds": 2.4776537000034295,
+            "gpu_peak_allocated_bytes": 943599104,
+            "gpu_peak_reserved_bytes": 1352663040
+          },
+          {
+            "epoch": 8,
+            "train_loss": 50.489775500510675,
+            "valid_loss": 45.228494562421524,
+            "train_seconds": 104.5545261820007,
+            "validation_seconds": 2.5752333189993806,
+            "gpu_peak_allocated_bytes": 942776320,
+            "gpu_peak_reserved_bytes": 1352663040
+          },
+          {
+            "epoch": 9,
+            "train_loss": 49.87731100607905,
+            "valid_loss": 44.86842565763564,
+            "train_seconds": 102.32794528700106,
+            "validation_seconds": 2.4395277350013203,
+            "gpu_peak_allocated_bytes": 941154816,
+            "gpu_peak_reserved_bytes": 1352663040
+          },
+          {
+            "epoch": 10,
+            "train_loss": 49.446809252394765,
+            "valid_loss": 44.60933863776071,
+            "train_seconds": 101.81683483199959,
+            "validation_seconds": 2.4362242259994673,
+            "gpu_peak_allocated_bytes": 942632448,
+            "gpu_peak_reserved_bytes": 1352663040
+          }
+        ],
+        "train_seconds": 1026.6657795710053,
+        "validation_seconds": 24.88668305000101,
+        "gpu_peak_allocated_bytes": 945103360,
+        "gpu_peak_reserved_bytes": 1352663040
+      },
+      "verification": {
+        "name": "sw_ke_lora_full_20261119",
+        "best_checkpoint": "results/train/sw_ke_lora_full_20261119/best.pt",
+        "metadata": {
+          "sha256": "4598cd4d72a05765e7711ad9593a6b02b7bb434474f459bf04743123a27ee69a",
+          "method": "lora",
+          "training_language": "sw_ke",
+          "epoch": 10,
+          "method_options": {
+            "placement": "both",
+            "rank": 8,
+            "alpha": 16.0,
+            "dropout": 0.0
+          }
+        },
+        "optimizer_steps": [
+          29980
+        ],
+        "last_epoch": 10,
+        "all_checkpoint_tensors_finite": true,
+        "shared_evaluator_strict_loading": true,
+        "trainable_parameter_selection_correct": true,
+        "frozen_pretrained_tensors_equal": true,
+        "full_ft_changed_tensor_count": null,
+        "decode_check": {
+          "samples": 1,
+          "full_manifest": false,
+          "language": "sw_ke",
+          "device": "cuda",
+          "beam_size": 5,
+          "id": 1999,
+          "reference": "katika miaka yote ya 1960 brzezinski alimfanyia kazi john f. kennedy kama mshauri wake na pia utawala wa lyndon b. johnson",
+          "hypothesis": "katika miaka yote ya elfu moja mia tisa sitini jenziski alimfanya kazi john fknedi kama mshauri wake na pia utawala wa leonod b johnson"
+        }
+      }
+    },
+    {
+      "execution": {
+        "name": "sw_ke_adapter_1h_20261119",
+        "method": "adapter",
+        "regime": "1h",
+        "lr": 0.0001,
+        "output_dir": "results/train/sw_ke_adapter_1h_20261119",
+        "log": "logs/train_sw_ke_adapter_1h_20261119.log",
+        "status": "completed",
+        "initial_epochs": 5,
+        "started_at": "2026-11-19T15:06:50.086430-05:00",
+        "argv": [
+          "/home/houtian/Desktop/repos/18781/owsm-low-resource-asr/.venv/bin/python",
+          "-u",
+          "-m",
+          "src.train",
+          "--config",
+          "configs/adapter.yaml",
+          "--lang",
+          "sw_ke",
+          "--train-manifest",
+          "configs/data/sw_ke/train_1h.jsonl",
+          "--valid-manifest",
+          "configs/data/sw_ke/validation.jsonl",
+          "--output-dir",
+          "results/train/sw_ke_adapter_1h_20261119",
+          "--epochs",
+          "10",
+          "--batch-size",
+          "1",
+          "--lr",
+          "0.0001",
+          "--seed",
+          "42",
+          "--threads",
+          "4",
+          "--resume"
+        ],
+        "ended_at": "2026-11-19T15:07:46.422112-05:00",
+        "command_wall_seconds": 56.32958995300032,
+        "returncode": 0,
+        "completed_epochs": 10,
+        "best_epoch": 10,
+        "best_validation_loss": 47.539698101225355
+      },
+      "training": {
+        "config": {
+          "model_tag": "espnet/owsm_v4_base_102M",
+          "method": "adapter",
+          "language": "sw_ke",
+          "seed": 42,
+          "batch_size": 1,
+          "lr": 0.0001,
+          "threads": 4,
+          "max_train_samples": null,
+          "max_valid_samples": null,
+          "device": "cuda",
+          "dtype": "float32",
+          "optimizer": "AdamW",
+          "weight_decay": 0.01,
+          "gradient_clip_norm": 5.0,
+          "audio_policy": "right_pad_30s_v1",
+          "max_seconds": 30.0,
+          "train": {
+            "manifest_sha256": "8de253a1c04de52ec87b62f382f10cac05c6cefba8e43b59c9a19ef3a2d9082b",
+            "effective_sha256": "d1f754fcaf02e3edc0f8b5cf655cb5e7fe6cfae555ea26663e224c8ee02e36a6",
+            "raw": {
+              "samples": 234,
+              "seconds": 3598.8600000000006,
+              "hours": 0.9996833333333335
+            },
+            "eligible": {
+              "samples": 234,
+              "seconds": 3598.8600000000006,
+              "hours": 0.9996833333333335
+            },
+            "used": {
+              "samples": 234,
+              "seconds": 3598.8600000000006,
+              "hours": 0.9996833333333335
+            },
+            "excluded_samples": 0,
+            "excluded_seconds": 0.0
+          },
+          "validation": {
+            "manifest_sha256": "444147a52cde2ce51330657b24bfcbd871a9939e88f32706d2c0a57bbbc16582",
+            "effective_sha256": "1fd941c41dcc2ffeb2fed38cdbf17d10aa80f70cef5a1ae088739e41ace73b9e",
+            "raw": {
+              "samples": 211,
+              "seconds": 2886.0599999999995,
+              "hours": 0.8016833333333332
+            },
+            "eligible": {
+              "samples": 210,
+              "seconds": 2843.64,
+              "hours": 0.7898999999999999
+            },
+            "used": {
+              "samples": 210,
+              "seconds": 2843.64,
+              "hours": 0.7898999999999999
+            },
+            "excluded_samples": 1,
+            "excluded_seconds": 42.41999999999962
+          },
+          "versions": {
+            "torch": "2.8.0+cu128",
+            "espnet": "202511",
+            "numpy": "2.2.6",
+            "soundfile": "0.14.0"
+          },
+          "method_options": {
+            "architecture": "ffn_output_residual_v1",
+            "placement": "both",
+            "bottleneck_dim": 64
+          }
+        },
+        "parameters": {
+          "total": 102515492,
+          "trainable": 595200
+        },
+        "runtime": {
+          "gpu": "NVIDIA GeForce RTX 5090",
+          "cuda_build": "12.8"
+        },
+        "request": {
+          "target_epochs": 10,
+          "resume": true,
+          "train_manifest": "/home/houtian/Desktop/repos/18781/owsm-low-resource-asr/configs/data/sw_ke/train_1h.jsonl",
+          "valid_manifest": "/home/houtian/Desktop/repos/18781/owsm-low-resource-asr/configs/data/sw_ke/validation.jsonl"
+        },
+        "completed_epochs": 10,
+        "best_validation_loss": 47.539698101225355,
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 65.07415108395438,
+            "valid_loss": 50.38297804877872,
+            "train_seconds": 8.107450805000553,
+            "validation_seconds": 2.6698401419998845,
+            "gpu_peak_allocated_bytes": 926823424,
+            "gpu_peak_reserved_bytes": 1348468736
+          },
+          {
+            "epoch": 2,
+            "train_loss": 58.592303642859825,
+            "valid_loss": 49.220318553561256,
+            "train_seconds": 7.199787623998418,
+            "validation_seconds": 2.3183087080033147,
+            "gpu_peak_allocated_bytes": 927945216,
+            "gpu_peak_reserved_bytes": 1348468736
+          },
+          {
+            "epoch": 3,
+            "train_loss": 56.50960657739232,
+            "valid_loss": 48.69368490037464,
+            "train_seconds": 6.984280552998825,
+            "validation_seconds": 2.3115444780050893,
+            "gpu_peak_allocated_bytes": 927766016,
+            "gpu_peak_reserved_bytes": 1348468736
+          },
+          {
+            "epoch": 4,
+            "train_loss": 55.364746815119034,
+            "valid_loss": 48.40525527908689,
+            "train_seconds": 6.857057887995325,
+            "validation_seconds": 2.332358011000906,
+            "gpu_peak_allocated_bytes": 927011840,
+            "gpu_peak_reserved_bytes": 1348468736
+          },
+          {
+            "epoch": 5,
+            "train_loss": 53.87969388309707,
+            "valid_loss": 48.029724171048116,
+            "train_seconds": 6.709124752000207,
+            "validation_seconds": 2.2945301069994457,
+            "gpu_peak_allocated_bytes": 926534656,
+            "gpu_peak_reserved_bytes": 1348468736
+          },
+          {
+            "epoch": 6,
+            "train_loss": 53.412960724952896,
+            "valid_loss": 47.93534049987793,
+            "train_seconds": 7.433456407999984,
+            "validation_seconds": 2.354803021000407,
+            "gpu_peak_allocated_bytes": 927021056,
+            "gpu_peak_reserved_bytes": 1348468736
+          },
+          {
+            "epoch": 7,
+            "train_loss": 51.9660397981986,
+            "valid_loss": 47.587823754265195,
+            "train_seconds": 7.141694009998901,
+            "validation_seconds": 2.351657275999969,
+            "gpu_peak_allocated_bytes": 928489472,
+            "gpu_peak_reserved_bytes": 1348468736
+          },
+          {
+            "epoch": 8,
+            "train_loss": 51.21352043926206,
+            "valid_loss": 47.68574268704369,
+            "train_seconds": 7.0941985359986575,
+            "validation_seconds": 2.3510528589995374,
+            "gpu_peak_allocated_bytes": 926103552,
+            "gpu_peak_reserved_bytes": 1348468736
+          },
+          {
+            "epoch": 9,
+            "train_loss": 50.78548531247,
+            "valid_loss": 47.57786948567345,
+            "train_seconds": 6.97903295299875,
+            "validation_seconds": 2.3485881310007244,
+            "gpu_peak_allocated_bytes": 927661056,
+            "gpu_peak_reserved_bytes": 1348468736
+          },
+          {
+            "epoch": 10,
+            "train_loss": 48.52482014028435,
+            "valid_loss": 47.539698101225355,
+            "train_seconds": 6.934700769001211,
+            "validation_seconds": 2.359254842000155,
+            "gpu_peak_allocated_bytes": 927662080,
+            "gpu_peak_reserved_bytes": 1348468736
+          }
+        ],
+        "train_seconds": 71.44078429799083,
+        "validation_seconds": 23.691937575009433,
+        "gpu_peak_allocated_bytes": 928489472,
+        "gpu_peak_reserved_bytes": 1348468736
+      },
+      "verification": {
+        "name": "sw_ke_adapter_1h_20261119",
+        "best_checkpoint": "results/train/sw_ke_adapter_1h_20261119/best.pt",
+        "metadata": {
+          "sha256": "981603f36e71a90ba13c1afd311d8bc3d50980e9fb51378837ceedb56a9614a8",
+          "method": "adapter",
+          "training_language": "sw_ke",
+          "epoch": 10,
+          "method_options": {
+            "architecture": "ffn_output_residual_v1",
+            "placement": "both",
+            "bottleneck_dim": 64
+          }
+        },
+        "optimizer_steps": [
+          2340
+        ],
+        "last_epoch": 10,
+        "all_checkpoint_tensors_finite": true,
+        "shared_evaluator_strict_loading": true,
+        "trainable_parameter_selection_correct": true,
+        "frozen_pretrained_tensors_equal": true,
+        "full_ft_changed_tensor_count": null,
+        "decode_check": {
+          "samples": 1,
+          "full_manifest": false,
+          "language": "sw_ke",
+          "device": "cuda",
+          "beam_size": 5,
+          "id": 1999,
+          "reference": "katika miaka yote ya 1960 brzezinski alimfanyia kazi john f. kennedy kama mshauri wake na pia utawala wa lyndon b. johnson",
+          "hypothesis": "katika miaka yote ya elfu moja 1870 jenziski aliinfanya kazi john f kened kama mshauri wake na pia utawala wa leonod bee johnson"
+        }
+      }
+    },
+    {
+      "execution": {
+        "name": "sw_ke_adapter_full_20261119",
+        "method": "adapter",
+        "regime": "full",
+        "lr": 0.0001,
+        "output_dir": "results/train/sw_ke_adapter_full_20261119",
+        "log": "logs/train_sw_ke_adapter_full_20261119.log",
+        "status": "completed",
+        "initial_epochs": 5,
+        "started_at": "2026-11-19T15:49:12.271705-05:00",
+        "argv": [
+          "/home/houtian/Desktop/repos/18781/owsm-low-resource-asr/.venv/bin/python",
+          "-u",
+          "-m",
+          "src.train",
+          "--config",
+          "configs/adapter.yaml",
+          "--lang",
+          "sw_ke",
+          "--train-manifest",
+          "configs/data/sw_ke/train_full.jsonl",
+          "--valid-manifest",
+          "configs/data/sw_ke/validation.jsonl",
+          "--output-dir",
+          "results/train/sw_ke_adapter_full_20261119",
+          "--epochs",
+          "10",
+          "--batch-size",
+          "1",
+          "--lr",
+          "0.0001",
+          "--seed",
+          "42",
+          "--threads",
+          "4",
+          "--resume"
+        ],
+        "ended_at": "2026-11-19T15:57:04.132640-05:00",
+        "command_wall_seconds": 471.8523731630012,
+        "returncode": 0,
+        "completed_epochs": 10,
+        "best_epoch": 10,
+        "best_validation_loss": 39.46830784252712
+      },
+      "training": {
+        "config": {
+          "model_tag": "espnet/owsm_v4_base_102M",
+          "method": "adapter",
+          "language": "sw_ke",
+          "seed": 42,
+          "batch_size": 1,
+          "lr": 0.0001,
+          "threads": 4,
+          "max_train_samples": null,
+          "max_valid_samples": null,
+          "device": "cuda",
+          "dtype": "float32",
+          "optimizer": "AdamW",
+          "weight_decay": 0.01,
+          "gradient_clip_norm": 5.0,
+          "audio_policy": "right_pad_30s_v1",
+          "max_seconds": 30.0,
+          "train": {
+            "manifest_sha256": "e7936bf1d0025ed7bc3137a50cdc34979f5b71387f948317ee14cdd36e6d0d94",
+            "effective_sha256": "4154fc459c981aaeb3de98e6de22a0709cc2f21b16b99f462c1f8465d1ff0e20",
+            "raw": {
+              "samples": 3070,
+              "seconds": 48495.78000000006,
+              "hours": 13.471050000000016
+            },
+            "eligible": {
+              "samples": 2998,
+              "seconds": 45885.90000000006,
+              "hours": 12.74608333333335
+            },
+            "used": {
+              "samples": 2998,
+              "seconds": 45885.90000000006,
+              "hours": 12.74608333333335
+            },
+            "excluded_samples": 72,
+            "excluded_seconds": 2609.8799999999974
+          },
+          "validation": {
+            "manifest_sha256": "444147a52cde2ce51330657b24bfcbd871a9939e88f32706d2c0a57bbbc16582",
+            "effective_sha256": "1fd941c41dcc2ffeb2fed38cdbf17d10aa80f70cef5a1ae088739e41ace73b9e",
+            "raw": {
+              "samples": 211,
+              "seconds": 2886.0599999999995,
+              "hours": 0.8016833333333332
+            },
+            "eligible": {
+              "samples": 210,
+              "seconds": 2843.64,
+              "hours": 0.7898999999999999
+            },
+            "used": {
+              "samples": 210,
+              "seconds": 2843.64,
+              "hours": 0.7898999999999999
+            },
+            "excluded_samples": 1,
+            "excluded_seconds": 42.41999999999962
+          },
+          "versions": {
+            "torch": "2.8.0+cu128",
+            "espnet": "202511",
+            "numpy": "2.2.6",
+            "soundfile": "0.14.0"
+          },
+          "method_options": {
+            "architecture": "ffn_output_residual_v1",
+            "placement": "both",
+            "bottleneck_dim": 64
+          }
+        },
+        "parameters": {
+          "total": 102515492,
+          "trainable": 595200
+        },
+        "runtime": {
+          "gpu": "NVIDIA GeForce RTX 5090",
+          "cuda_build": "12.8"
+        },
+        "request": {
+          "target_epochs": 10,
+          "resume": true,
+          "train_manifest": "/home/houtian/Desktop/repos/18781/owsm-low-resource-asr/configs/data/sw_ke/train_full.jsonl",
+          "valid_manifest": "/home/houtian/Desktop/repos/18781/owsm-low-resource-asr/configs/data/sw_ke/validation.jsonl"
+        },
+        "completed_epochs": 10,
+        "best_validation_loss": 39.46830784252712,
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 54.91511765537936,
+            "valid_loss": 45.61846502167838,
+            "train_seconds": 97.0269583929985,
+            "validation_seconds": 2.3148891890014056,
+            "gpu_peak_allocated_bytes": 935505920,
+            "gpu_peak_reserved_bytes": 1348468736
+          },
+          {
+            "epoch": 2,
+            "train_loss": 50.247135092529795,
+            "valid_loss": 43.44841123762585,
+            "train_seconds": 89.20135149399721,
+            "validation_seconds": 2.3188766399980523,
+            "gpu_peak_allocated_bytes": 936050176,
+            "gpu_peak_reserved_bytes": 1348468736
+          },
+          {
+            "epoch": 3,
+            "train_loss": 47.669892571543436,
+            "valid_loss": 42.812410113925026,
+            "train_seconds": 89.52975408999919,
+            "validation_seconds": 2.3153404319964466,
+            "gpu_peak_allocated_bytes": 933015040,
+            "gpu_peak_reserved_bytes": 1348468736
+          },
+          {
+            "epoch": 4,
+            "train_loss": 45.55870269536177,
+            "valid_loss": 41.81360033126104,
+            "train_seconds": 89.75407882199943,
+            "validation_seconds": 2.2854993639994063,
+            "gpu_peak_allocated_bytes": 937457152,
+            "gpu_peak_reserved_bytes": 1350565888
+          },
+          {
+            "epoch": 5,
+            "train_loss": 44.28947396036623,
+            "valid_loss": 41.10929818380447,
+            "train_seconds": 88.2172986949954,
+            "validation_seconds": 2.282452078994538,
+            "gpu_peak_allocated_bytes": 936109056,
+            "gpu_peak_reserved_bytes": 1350565888
+          },
+          {
+            "epoch": 6,
+            "train_loss": 42.60550109444657,
+            "valid_loss": 40.800876497087025,
+            "train_seconds": 92.49299374399925,
+            "validation_seconds": 2.4551045010011876,
+            "gpu_peak_allocated_bytes": 934978048,
+            "gpu_peak_reserved_bytes": 1348468736
+          },
+          {
+            "epoch": 7,
+            "train_loss": 41.502313896526566,
+            "valid_loss": 40.8828227906,
+            "train_seconds": 90.70272598900192,
+            "validation_seconds": 2.308628951002902,
+            "gpu_peak_allocated_bytes": 935703552,
+            "gpu_peak_reserved_bytes": 1348468736
+          },
+          {
+            "epoch": 8,
+            "train_loss": 40.43522174530144,
+            "valid_loss": 40.1772380170368,
+            "train_seconds": 89.37817526300205,
+            "validation_seconds": 2.3156032299993967,
+            "gpu_peak_allocated_bytes": 937451520,
+            "gpu_peak_reserved_bytes": 1348468736
+          },
+          {
+            "epoch": 9,
+            "train_loss": 39.40727226626006,
+            "valid_loss": 39.75346844309852,
+            "train_seconds": 89.3996250679993,
+            "validation_seconds": 2.4675988759991014,
+            "gpu_peak_allocated_bytes": 934923264,
+            "gpu_peak_reserved_bytes": 1348468736
+          },
+          {
+            "epoch": 10,
+            "train_loss": 38.566769401179386,
+            "valid_loss": 39.46830784252712,
+            "train_seconds": 89.00745720800114,
+            "validation_seconds": 2.329948467999202,
+            "gpu_peak_allocated_bytes": 934431744,
+            "gpu_peak_reserved_bytes": 1348468736
+          }
+        ],
+        "train_seconds": 904.7104187659934,
+        "validation_seconds": 23.39394172999164,
+        "gpu_peak_allocated_bytes": 937457152,
+        "gpu_peak_reserved_bytes": 1350565888
+      },
+      "verification": {
+        "name": "sw_ke_adapter_full_20261119",
+        "best_checkpoint": "results/train/sw_ke_adapter_full_20261119/best.pt",
+        "metadata": {
+          "sha256": "180e49d5aed4411661b155fbc95966ca3d34676465e3feeb4f624a42f8f85b9d",
+          "method": "adapter",
+          "training_language": "sw_ke",
+          "epoch": 10,
+          "method_options": {
+            "architecture": "ffn_output_residual_v1",
+            "placement": "both",
+            "bottleneck_dim": 64
+          }
+        },
+        "optimizer_steps": [
+          29980
+        ],
+        "last_epoch": 10,
+        "all_checkpoint_tensors_finite": true,
+        "shared_evaluator_strict_loading": true,
+        "trainable_parameter_selection_correct": true,
+        "frozen_pretrained_tensors_equal": true,
+        "full_ft_changed_tensor_count": null,
+        "decode_check": {
+          "samples": 1,
+          "full_manifest": false,
+          "language": "sw_ke",
+          "device": "cuda",
+          "beam_size": 5,
+          "id": 1999,
+          "reference": "katika miaka yote ya 1960 brzezinski alimfanyia kazi john f. kennedy kama mshauri wake na pia utawala wa lyndon b. johnson",
+          "hypothesis": "katika miaka yote ya 1770 jenziski aliinfanya kazi john fknedi kama mshauri wake na pia utawala wa leo nod bee johnson"
+        }
+      }
+    }
+  ],
+  "new_training_command_wall_seconds": 3166.394832949998,
+  "full_test_evaluation": null
+}

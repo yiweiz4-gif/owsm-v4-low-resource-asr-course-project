@@ -1,0 +1,15 @@
+project: owsm-low-resource-asr
+model:
+  tag: espnet/owsm_v4_base_102M
+  language_symbol: "<eng>"  # inference smoke test only; select target languages in Phase 2
+  task_symbol: "<asr>"
+  beam_size: 5
+  maxlenratio: 1.0
+adapter:
+  enabled: false
+  placement: both  # reserved for Phase 3: encoder | decoder | both
+  bottleneck_dim: 64
+experiment:
+  seed: 42
+  method: zero_shot
+  data_regime: 1h

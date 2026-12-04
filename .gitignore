@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+data/
+models/
+results/**/*.pt
+results/**/*.pth
+*.ckpt
+*.log
+predictions.jsonl

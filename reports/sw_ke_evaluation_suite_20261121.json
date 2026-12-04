@@ -1,0 +1,183 @@
+{
+  "report_date": "2026-11-21",
+  "suite_status": "completed",
+  "protocol": {
+    "beam_size": 5,
+    "device": "cuda",
+    "threads": 4
+  },
+  "baselines": {
+    "sw_ke": {
+      "samples": 487,
+      "audio_hours": 1.9276166666666659,
+      "word_errors": 3386,
+      "reference_words": 9998,
+      "character_errors": 5782,
+      "reference_characters": 53445,
+      "wer_percent": 33.86677335467093,
+      "cer_percent": 10.818598559266535
+    },
+    "en_us": {
+      "samples": 647,
+      "audio_hours": 1.7744166666666663,
+      "word_errors": 1758,
+      "reference_words": 14573,
+      "character_errors": 4156,
+      "reference_characters": 69950,
+      "wer_percent": 12.063404926919645,
+      "cer_percent": 5.941386704789135
+    }
+  },
+  "results": [
+    {
+      "method": "full_ft",
+      "regime": "1h",
+      "language": "sw_ke",
+      "checkpoint": "results/train/sw_ke_full_ft_1h_20261119/best.pt",
+      "samples": 487,
+      "wer_percent": 30.63612722544509,
+      "cer_percent": 10.279726821966507,
+      "wer_delta_points": -3.2306461292258426,
+      "cer_delta_points": -0.5388717373000276,
+      "decode_seconds": 583.0591166780614
+    },
+    {
+      "method": "full_ft",
+      "regime": "1h",
+      "language": "en_us",
+      "checkpoint": "results/train/sw_ke_full_ft_1h_20261119/best.pt",
+      "samples": 647,
+      "wer_percent": 12.406505180813834,
+      "cer_percent": 6.0028591851322375,
+      "wer_delta_points": 0.34310025389418897,
+      "cer_delta_points": 0.061472480343102376,
+      "decode_seconds": 812.4945244189985
+    },
+    {
+      "method": "full_ft",
+      "regime": "full",
+      "language": "sw_ke",
+      "checkpoint": "results/train/sw_ke_full_ft_full_20261119/best.pt",
+      "samples": 487,
+      "wer_percent": 22.394478895779155,
+      "cer_percent": 6.793900271306951,
+      "wer_delta_points": -11.472294458891778,
+      "cer_delta_points": -4.024698287959584,
+      "decode_seconds": 589.1128531630457
+    },
+    {
+      "method": "full_ft",
+      "regime": "full",
+      "language": "en_us",
+      "checkpoint": "results/train/sw_ke_full_ft_full_20261119/best.pt",
+      "samples": 647,
+      "wer_percent": 105.46215604199547,
+      "cer_percent": 59.33523945675483,
+      "wer_delta_points": 93.39875111507583,
+      "cer_delta_points": 53.393852751965696,
+      "decode_seconds": 840.5974715840166
+    },
+    {
+      "method": "lora",
+      "regime": "1h",
+      "language": "sw_ke",
+      "checkpoint": "results/train/sw_ke_lora_1h_20261119/best.pt",
+      "samples": 487,
+      "wer_percent": 32.81656331266253,
+      "cer_percent": 10.657685471045,
+      "wer_delta_points": -1.050210042008402,
+      "cer_delta_points": -0.16091308822153572,
+      "decode_seconds": 627.395332446009
+    },
+    {
+      "method": "lora",
+      "regime": "1h",
+      "language": "en_us",
+      "checkpoint": "results/train/sw_ke_lora_1h_20261119/best.pt",
+      "samples": 647,
+      "wer_percent": 11.912440815206203,
+      "cer_percent": 5.848463187991422,
+      "wer_delta_points": -0.15096411171344215,
+      "cer_delta_points": -0.09292351679771294,
+      "decode_seconds": 956.588290737036
+    },
+    {
+      "method": "lora",
+      "regime": "full",
+      "language": "sw_ke",
+      "checkpoint": "results/train/sw_ke_lora_full_20261119/best.pt",
+      "samples": 487,
+      "wer_percent": 29.095819163832765,
+      "cer_percent": 9.690335859294603,
+      "wer_delta_points": -4.770954190838168,
+      "cer_delta_points": -1.1282626999719323,
+      "decode_seconds": 707.8534223250208
+    },
+    {
+      "method": "lora",
+      "regime": "full",
+      "language": "en_us",
+      "checkpoint": "results/train/sw_ke_lora_full_20261119/best.pt",
+      "samples": 647,
+      "wer_percent": 11.967336855829274,
+      "cer_percent": 5.8284488920657616,
+      "wer_delta_points": -0.09606807109037163,
+      "cer_delta_points": -0.11293781272337355,
+      "decode_seconds": 985.5380402389892
+    },
+    {
+      "method": "adapter",
+      "regime": "1h",
+      "language": "sw_ke",
+      "checkpoint": "results/train/sw_ke_adapter_1h_20261119/best.pt",
+      "samples": 487,
+      "wer_percent": 31.95639127825565,
+      "cer_percent": 10.242305173542894,
+      "wer_delta_points": -1.9103820764152815,
+      "cer_delta_points": -0.5762933857236412,
+      "decode_seconds": 991.029651114994
+    },
+    {
+      "method": "adapter",
+      "regime": "1h",
+      "language": "en_us",
+      "checkpoint": "results/train/sw_ke_adapter_1h_20261119/best.pt",
+      "samples": 647,
+      "wer_percent": 12.639813353461882,
+      "cer_percent": 6.450321658327376,
+      "wer_delta_points": 0.5764084265422369,
+      "cer_delta_points": 0.5089349535382413,
+      "decode_seconds": 897.9842130479972
+    },
+    {
+      "method": "adapter",
+      "regime": "full",
+      "language": "sw_ke",
+      "checkpoint": "results/train/sw_ke_adapter_full_20261119/best.pt",
+      "samples": 487,
+      "wer_percent": 25.49509901980396,
+      "cer_percent": 7.761249883057348,
+      "wer_delta_points": -8.371674334866974,
+      "cer_delta_points": -3.0573486762091866,
+      "decode_seconds": 614.1014273819976
+    },
+    {
+      "method": "adapter",
+      "regime": "full",
+      "language": "en_us",
+      "checkpoint": "results/train/sw_ke_adapter_full_20261119/best.pt",
+      "samples": 647,
+      "wer_percent": 13.854388252247306,
+      "cer_percent": 7.310936383130808,
+      "wer_delta_points": 1.7909833253276606,
+      "cer_delta_points": 1.3695496783416727,
+      "decode_seconds": 895.8913047209969
+    }
+  ],
+  "spanish_supplement": {
+    "report_date": "2026-11-25",
+    "report": "reports/sw_ke_spanish_evaluation_suite_20261125.json",
+    "evaluated_samples": 907,
+    "completed_checkpoint_evaluations": 6
+  }
+}

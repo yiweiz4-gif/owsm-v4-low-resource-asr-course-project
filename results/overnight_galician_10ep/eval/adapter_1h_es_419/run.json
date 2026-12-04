@@ -1,0 +1,34 @@
+{
+  "model_tag": "espnet/owsm_v4_base_102M",
+  "language": "es_419",
+  "lang_sym": "<spa>",
+  "task_sym": "<asr>",
+  "beam_size": 5,
+  "maxlenratio": 1.0,
+  "dtype": "float32",
+  "device": "cuda",
+  "normalization": "nfkc_casefold_punctuation_symbols_to_space_v1",
+  "cer_spaces": false,
+  "limit": null,
+  "seed": 42,
+  "threads": 4,
+  "manifest_sha256": "191416d9f829cea118764be634f943edafada971b6ec3258cddc3deebc36eb33",
+  "versions": {
+    "torch": "2.11.0+cu128",
+    "espnet": "202610.post2",
+    "numpy": "2.5.4",
+    "soundfile": "0.14.0",
+    "editdistance": "0.8.1"
+  },
+  "checkpoint": {
+    "sha256": "1dd9c51e0a034a2b495d1537f59415eea1bc09b721011bc2d73ae8e8b742f733",
+    "method": "adapter",
+    "training_language": "gl_es",
+    "epoch": 10,
+    "method_options": {
+      "architecture": "ffn_output_residual_v1",
+      "placement": "both",
+      "bottleneck_dim": 64
+    }
+  }
+}

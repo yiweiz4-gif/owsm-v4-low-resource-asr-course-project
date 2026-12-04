@@ -1,0 +1,388 @@
+{
+  "report_date": "2026-11-25",
+  "suite_status": "completed",
+  "protocol": {
+    "manifest": "configs/data/es_419/test_30s.jsonl",
+    "manifest_sha256": "191416d9f829cea118764be634f943edafada971b6ec3258cddc3deebc36eb33",
+    "raw_samples": 908,
+    "evaluated_samples": 907,
+    "excluded": [
+      {
+        "id": 1937,
+        "duration": 30.3,
+        "reason": "exceeds 30-second input window"
+      }
+    ],
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "scoring": "reports/evaluation_protocol.md",
+    "concurrent_checkpoint_evaluations": 2,
+    "note": "Baseline ran concurrently with the first checkpoint evaluations; decode times are not throughput benchmarks."
+  },
+  "baseline": {
+    "config": {
+      "model_tag": "espnet/owsm_v4_base_102M",
+      "language": "es_419",
+      "lang_sym": "<spa>",
+      "task_sym": "<asr>",
+      "beam_size": 5,
+      "maxlenratio": 1.0,
+      "dtype": "float32",
+      "device": "cuda",
+      "normalization": "nfkc_casefold_punctuation_symbols_to_space_v1",
+      "cer_spaces": false,
+      "limit": null,
+      "seed": 42,
+      "threads": 4,
+      "manifest_sha256": "191416d9f829cea118764be634f943edafada971b6ec3258cddc3deebc36eb33",
+      "versions": {
+        "torch": "2.8.0+cu128",
+        "espnet": "202511",
+        "numpy": "2.2.6",
+        "soundfile": "0.14.0",
+        "editdistance": "0.8.1"
+      }
+    },
+    "samples": 907,
+    "full_manifest": true,
+    "audio_hours": 3.0821666666666676,
+    "decode_seconds": 3552.279763199016,
+    "word_errors": 2258,
+    "reference_words": 23259,
+    "character_errors": 4477,
+    "reference_characters": 113944,
+    "wer_percent": 9.708069994410765,
+    "cer_percent": 3.92912307800323
+  },
+  "results": [
+    {
+      "method": "full_ft",
+      "regime": "1h",
+      "language": "es_419",
+      "checkpoint": "results/train/sw_ke_full_ft_1h_20261119/best.pt",
+      "output_dir": "results/evaluation/sw_ke_spanish_20261125/sw_ke_full_ft_1h_20261119/es_419",
+      "summary": {
+        "config": {
+          "model_tag": "espnet/owsm_v4_base_102M",
+          "language": "es_419",
+          "lang_sym": "<spa>",
+          "task_sym": "<asr>",
+          "beam_size": 5,
+          "maxlenratio": 1.0,
+          "dtype": "float32",
+          "device": "cuda",
+          "normalization": "nfkc_casefold_punctuation_symbols_to_space_v1",
+          "cer_spaces": false,
+          "limit": null,
+          "seed": 42,
+          "threads": 4,
+          "manifest_sha256": "191416d9f829cea118764be634f943edafada971b6ec3258cddc3deebc36eb33",
+          "versions": {
+            "torch": "2.8.0+cu128",
+            "espnet": "202511",
+            "numpy": "2.2.6",
+            "soundfile": "0.14.0",
+            "editdistance": "0.8.1"
+          },
+          "checkpoint": {
+            "sha256": "9599e4e0ce356dd116fcdd11344132eeb46d0361f53c851376bc2acba3cc437e",
+            "method": "full_ft",
+            "training_language": "sw_ke",
+            "epoch": 10
+          }
+        },
+        "samples": 907,
+        "full_manifest": true,
+        "audio_hours": 3.0821666666666676,
+        "decode_seconds": 3691.993807385994,
+        "word_errors": 2473,
+        "reference_words": 23259,
+        "character_errors": 4799,
+        "reference_characters": 113944,
+        "wer_percent": 10.63244335526033,
+        "cer_percent": 4.211718036930422
+      },
+      "wer_delta_points": 0.9243733608495646,
+      "cer_delta_points": 0.2825949589271919
+    },
+    {
+      "method": "full_ft",
+      "regime": "full",
+      "language": "es_419",
+      "checkpoint": "results/train/sw_ke_full_ft_full_20261119/best.pt",
+      "output_dir": "results/evaluation/sw_ke_spanish_20261125/sw_ke_full_ft_full_20261119/es_419",
+      "summary": {
+        "config": {
+          "model_tag": "espnet/owsm_v4_base_102M",
+          "language": "es_419",
+          "lang_sym": "<spa>",
+          "task_sym": "<asr>",
+          "beam_size": 5,
+          "maxlenratio": 1.0,
+          "dtype": "float32",
+          "device": "cuda",
+          "normalization": "nfkc_casefold_punctuation_symbols_to_space_v1",
+          "cer_spaces": false,
+          "limit": null,
+          "seed": 42,
+          "threads": 4,
+          "manifest_sha256": "191416d9f829cea118764be634f943edafada971b6ec3258cddc3deebc36eb33",
+          "versions": {
+            "torch": "2.8.0+cu128",
+            "espnet": "202511",
+            "numpy": "2.2.6",
+            "soundfile": "0.14.0",
+            "editdistance": "0.8.1"
+          },
+          "checkpoint": {
+            "sha256": "2c099fc451367493d0118e80fdc4abe22e1cc16d9ca82ddac243063265252b33",
+            "method": "full_ft",
+            "training_language": "sw_ke",
+            "epoch": 10
+          }
+        },
+        "samples": 907,
+        "full_manifest": true,
+        "audio_hours": 3.0821666666666676,
+        "decode_seconds": 3871.949725806002,
+        "word_errors": 18313,
+        "reference_words": 23259,
+        "character_errors": 45891,
+        "reference_characters": 113944,
+        "wer_percent": 78.73511328947934,
+        "cer_percent": 40.275047391701186
+      },
+      "wer_delta_points": 69.02704329506858,
+      "cer_delta_points": 36.34592431369796
+    },
+    {
+      "method": "lora",
+      "regime": "1h",
+      "language": "es_419",
+      "checkpoint": "results/train/sw_ke_lora_1h_20261119/best.pt",
+      "output_dir": "results/evaluation/sw_ke_spanish_20261125/sw_ke_lora_1h_20261119/es_419",
+      "summary": {
+        "config": {
+          "model_tag": "espnet/owsm_v4_base_102M",
+          "language": "es_419",
+          "lang_sym": "<spa>",
+          "task_sym": "<asr>",
+          "beam_size": 5,
+          "maxlenratio": 1.0,
+          "dtype": "float32",
+          "device": "cuda",
+          "normalization": "nfkc_casefold_punctuation_symbols_to_space_v1",
+          "cer_spaces": false,
+          "limit": null,
+          "seed": 42,
+          "threads": 4,
+          "manifest_sha256": "191416d9f829cea118764be634f943edafada971b6ec3258cddc3deebc36eb33",
+          "versions": {
+            "torch": "2.8.0+cu128",
+            "espnet": "202511",
+            "numpy": "2.2.6",
+            "soundfile": "0.14.0",
+            "editdistance": "0.8.1"
+          },
+          "checkpoint": {
+            "sha256": "26e74b524a8638a5b67d247c051c827dae68a1ca9ecad7a5f11880607282a15d",
+            "method": "lora",
+            "training_language": "sw_ke",
+            "epoch": 10,
+            "method_options": {
+              "placement": "both",
+              "rank": 8,
+              "alpha": 16.0,
+              "dropout": 0.0
+            }
+          }
+        },
+        "samples": 907,
+        "full_manifest": true,
+        "audio_hours": 3.0821666666666676,
+        "decode_seconds": 2740.9977014909928,
+        "word_errors": 2299,
+        "reference_words": 23259,
+        "character_errors": 4620,
+        "reference_characters": 113944,
+        "wer_percent": 9.884345844619288,
+        "cer_percent": 4.054623323737976
+      },
+      "wer_delta_points": 0.17627585020852266,
+      "cer_delta_points": 0.1255002457347465
+    },
+    {
+      "method": "lora",
+      "regime": "full",
+      "language": "es_419",
+      "checkpoint": "results/train/sw_ke_lora_full_20261119/best.pt",
+      "output_dir": "results/evaluation/sw_ke_spanish_20261125/sw_ke_lora_full_20261119/es_419",
+      "summary": {
+        "config": {
+          "model_tag": "espnet/owsm_v4_base_102M",
+          "language": "es_419",
+          "lang_sym": "<spa>",
+          "task_sym": "<asr>",
+          "beam_size": 5,
+          "maxlenratio": 1.0,
+          "dtype": "float32",
+          "device": "cuda",
+          "normalization": "nfkc_casefold_punctuation_symbols_to_space_v1",
+          "cer_spaces": false,
+          "limit": null,
+          "seed": 42,
+          "threads": 4,
+          "manifest_sha256": "191416d9f829cea118764be634f943edafada971b6ec3258cddc3deebc36eb33",
+          "versions": {
+            "torch": "2.8.0+cu128",
+            "espnet": "202511",
+            "numpy": "2.2.6",
+            "soundfile": "0.14.0",
+            "editdistance": "0.8.1"
+          },
+          "checkpoint": {
+            "sha256": "4598cd4d72a05765e7711ad9593a6b02b7bb434474f459bf04743123a27ee69a",
+            "method": "lora",
+            "training_language": "sw_ke",
+            "epoch": 10,
+            "method_options": {
+              "placement": "both",
+              "rank": 8,
+              "alpha": 16.0,
+              "dropout": 0.0
+            }
+          }
+        },
+        "samples": 907,
+        "full_manifest": true,
+        "audio_hours": 3.0821666666666676,
+        "decode_seconds": 2986.368400461046,
+        "word_errors": 2345,
+        "reference_words": 23259,
+        "character_errors": 4755,
+        "reference_characters": 113944,
+        "wer_percent": 10.082118749731286,
+        "cer_percent": 4.173102576704346
+      },
+      "wer_delta_points": 0.37404875532052095,
+      "cer_delta_points": 0.2439794987011159
+    },
+    {
+      "method": "adapter",
+      "regime": "1h",
+      "language": "es_419",
+      "checkpoint": "results/train/sw_ke_adapter_1h_20261119/best.pt",
+      "output_dir": "results/evaluation/sw_ke_spanish_20261125/sw_ke_adapter_1h_20261119/es_419",
+      "summary": {
+        "config": {
+          "model_tag": "espnet/owsm_v4_base_102M",
+          "language": "es_419",
+          "lang_sym": "<spa>",
+          "task_sym": "<asr>",
+          "beam_size": 5,
+          "maxlenratio": 1.0,
+          "dtype": "float32",
+          "device": "cuda",
+          "normalization": "nfkc_casefold_punctuation_symbols_to_space_v1",
+          "cer_spaces": false,
+          "limit": null,
+          "seed": 42,
+          "threads": 4,
+          "manifest_sha256": "191416d9f829cea118764be634f943edafada971b6ec3258cddc3deebc36eb33",
+          "versions": {
+            "torch": "2.8.0+cu128",
+            "espnet": "202511",
+            "numpy": "2.2.6",
+            "soundfile": "0.14.0",
+            "editdistance": "0.8.1"
+          },
+          "checkpoint": {
+            "sha256": "981603f36e71a90ba13c1afd311d8bc3d50980e9fb51378837ceedb56a9614a8",
+            "method": "adapter",
+            "training_language": "sw_ke",
+            "epoch": 10,
+            "method_options": {
+              "architecture": "ffn_output_residual_v1",
+              "placement": "both",
+              "bottleneck_dim": 64
+            }
+          }
+        },
+        "samples": 907,
+        "full_manifest": true,
+        "audio_hours": 3.0821666666666676,
+        "decode_seconds": 2858.6869432509866,
+        "word_errors": 2334,
+        "reference_words": 23259,
+        "character_errors": 4610,
+        "reference_characters": 113944,
+        "wer_percent": 10.034825228943635,
+        "cer_percent": 4.045847082777505
+      },
+      "wer_delta_points": 0.3267552345328699,
+      "cer_delta_points": 0.11672400477427525
+    },
+    {
+      "method": "adapter",
+      "regime": "full",
+      "language": "es_419",
+      "checkpoint": "results/train/sw_ke_adapter_full_20261119/best.pt",
+      "output_dir": "results/evaluation/sw_ke_spanish_20261125/sw_ke_adapter_full_20261119/es_419",
+      "summary": {
+        "config": {
+          "model_tag": "espnet/owsm_v4_base_102M",
+          "language": "es_419",
+          "lang_sym": "<spa>",
+          "task_sym": "<asr>",
+          "beam_size": 5,
+          "maxlenratio": 1.0,
+          "dtype": "float32",
+          "device": "cuda",
+          "normalization": "nfkc_casefold_punctuation_symbols_to_space_v1",
+          "cer_spaces": false,
+          "limit": null,
+          "seed": 42,
+          "threads": 4,
+          "manifest_sha256": "191416d9f829cea118764be634f943edafada971b6ec3258cddc3deebc36eb33",
+          "versions": {
+            "torch": "2.8.0+cu128",
+            "espnet": "202511",
+            "numpy": "2.2.6",
+            "soundfile": "0.14.0",
+            "editdistance": "0.8.1"
+          },
+          "checkpoint": {
+            "sha256": "180e49d5aed4411661b155fbc95966ca3d34676465e3feeb4f624a42f8f85b9d",
+            "method": "adapter",
+            "training_language": "sw_ke",
+            "epoch": 10,
+            "method_options": {
+              "architecture": "ffn_output_residual_v1",
+              "placement": "both",
+              "bottleneck_dim": 64
+            }
+          }
+        },
+        "samples": 907,
+        "full_manifest": true,
+        "audio_hours": 3.0821666666666676,
+        "decode_seconds": 2601.25946732595,
+        "word_errors": 2670,
+        "reference_words": 23259,
+        "character_errors": 5330,
+        "reference_characters": 113944,
+        "wer_percent": 11.479427318457372,
+        "cer_percent": 4.677736431931475
+      },
+      "wer_delta_points": 1.7713573240466065,
+      "cer_delta_points": 0.7486133539282451
+    }
+  ],
+  "verification": {
+    "predictions_match_ordered_manifest": true,
+    "corpus_scores_recomputed": true,
+    "checkpoint_hashes_verified": true,
+    "checkpoints_match_previous_sw_and_en_runs": true,
+    "source_hashes_unchanged": true,
+    "manifest_matches_galician_spanish_evaluation": true
+  }
+}

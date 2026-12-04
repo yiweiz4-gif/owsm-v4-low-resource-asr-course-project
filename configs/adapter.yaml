@@ -1,0 +1,5 @@
+method: adapter
+adapter:
+  placement: both  # encoder | decoder | both
+  bottleneck_dim: 64
+  architecture: ffn_output_residual_v1

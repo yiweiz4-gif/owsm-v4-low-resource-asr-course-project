@@ -1,0 +1,41 @@
+{
+  "config": {
+    "model_tag": "espnet/owsm_v4_base_102M",
+    "language": "es_419",
+    "lang_sym": "<spa>",
+    "task_sym": "<asr>",
+    "beam_size": 5,
+    "maxlenratio": 1.0,
+    "dtype": "float32",
+    "device": "cuda",
+    "normalization": "nfkc_casefold_punctuation_symbols_to_space_v1",
+    "cer_spaces": false,
+    "limit": null,
+    "seed": 42,
+    "threads": 4,
+    "manifest_sha256": "191416d9f829cea118764be634f943edafada971b6ec3258cddc3deebc36eb33",
+    "versions": {
+      "torch": "2.11.0+cu128",
+      "espnet": "202610.post2",
+      "numpy": "2.5.4",
+      "soundfile": "0.14.0",
+      "editdistance": "0.8.1"
+    },
+    "checkpoint": {
+      "sha256": "f794356043a16d6f6d005cf3cb6f60b6942af5db97edf06d0ebf5405f42acd98",
+      "method": "full_ft",
+      "training_language": "gl_es",
+      "epoch": 7
+    }
+  },
+  "samples": 907,
+  "full_manifest": true,
+  "audio_hours": 3.0821666666666663,
+  "decode_seconds": 4499.848986131932,
+  "word_errors": 5837,
+  "reference_words": 23259,
+  "character_errors": 8681,
+  "reference_characters": 113944,
+  "wer_percent": 25.09566189432048,
+  "cer_percent": 7.618654777785579
+}
