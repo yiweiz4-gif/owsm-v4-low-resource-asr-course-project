@@ -1,7 +1,11 @@
-OWSM v4 Low-Resource ASR Adaptation
+**OWSM v4 Low-Resource ASR Adaptation**
+
 Course project for 11-751 / 18-781.
+
 We investigate adaptation of `espnet/owsm\_v4\_base\_102M` to Galician (`gl\_es`) and Swahili (`sw\_ke`), comparing full fine-tuning, LoRA, and bottleneck adapters under fixed 1-hour and full-data conditions. We report ASR accuracy (WER/CER), training cost, and retention on English (`en\_us`) and Spanish (`es\_419`). The results and analysis are presented in the separately submitted course paper.
+
 Repository structure
+
 `src/train.py`: shared training and validation loop, checkpoint management.
 `src/methods/`: method dispatch and implementations of full fine-tuning, LoRA, and adapters.
 `src/evaluate.py`: common decoding and corpus WER/CER evaluation.
@@ -10,10 +14,14 @@ Repository structure
 `configs/`: model/method configuration files and FLEURS manifests.
 `reports/`: official Swahili experiment suites and selected zero-shot summaries.
 `results/`: selected Galician training/evaluation summaries and Galician baseline.
+
 The same `src.train` entry point is used for all three adaptation methods. Each of the 12 runs starts independently from the pretrained Base model, rather than continuing from a different data-size condition.
+
 Environment and data
+
 A recorded Python/CUDA environment is provided in `requirements-linux-cu128.lock.txt`. ESPnet, PyTorch, Hugging Face Datasets, SoundFile, and `editdistance` are used by the project. Hardware/software configurations differed between the two experiment suites; the lock file is a record of one environment, not a guarantee of cross-platform reproduction.
 From the repository root, prepare the datasets:
+
 ```bash
 python scripts/prepare\_fleurs.py --lang gl\_es
 python scripts/prepare\_fleurs.py --lang sw\_ke
@@ -62,8 +70,11 @@ python -m src.evaluate \\
   --checkpoint results/train/gl\_es\_full\_ft\_1h/best.pt \\
   --output-dir results/eval/gl\_es\_full\_ft\_1h --beam-size 5
 ```
+
 For English or Spanish retention, use `configs/data/en\_us/test.jsonl` or `configs/data/es\_419/test\_30s.jsonl` with the same trained checkpoint. The shared evaluator normalizes references and hypotheses consistently and reports corpus-level WER and CER. An evaluation rerun requires the trained checkpoint; large checkpoint and audio files are not part of this lightweight submission.
+
 Results
+
 The complete experimental comparisons, main tables, and interpretation are in the separately submitted course paper. This archive contains the machine-readable summaries, rather than duplicated tables or per-utterance predictions:
 `reports/zero\_shot\_results.json`: Swahili, English, and Spanish zero-shot results. The paper's Spanish baseline is 9.71% WER.
 `results/baseline/gl\_es\_full/summary.json`: Galician zero-shot baseline (36.39% WER).
